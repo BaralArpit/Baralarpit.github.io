@@ -1,0 +1,22 @@
+# Arpit Baral — Fractional CMO & B2B Demand Generation Consultant
+
+> Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned $18M+ in annual ad spend. Available remotely to US and European companies as a fractional CMO, consultant, or full-time VP of Growth / Head of Performance Marketing.
+
+## Services
+- Fractional CMO: part-time senior marketing leadership (strategy, budget, team direction, pipeline reporting)
+- B2B demand generation: ICP and TAM definition, MQL-to-SQL optimization
+- Paid media and ABM: Google Ads, LinkedIn Ads, Meta, DV360
+- Attribution and analytics: multi-touch attribution, GA4, Power BI, Looker, RFM segmentation
+- MarTech and CDP architecture
+- AI marketing automation: custom agents on the Claude API
+
+## Selected results
+- Rebuilt multi-touch attribution: ~22% of budget shifted upper-funnel, 28% CPA improvement
+- Cut target account market by 40% while SQL rates rose
+- Reduced D2C media wastage by 25% with RFM segmentation
+- Built production AI agents on the Claude API reclaiming ~15 hours/week of analyst time
+
+## Links
+- Portfolio: https://arpitbaral.com/
+- LinkedIn: https://www.linkedin.com/in/arpit-baral01
+- Contact: baralarpit999@gmail.com

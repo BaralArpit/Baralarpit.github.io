@@ -3,823 +3,2275 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Arpit Baral — Fractional Growth &amp; Advisory</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<title>Arpit Baral — Fractional CMO &amp; B2B Demand Generation Consultant</title>
+<meta name="description" content="Remote fractional CMO &amp; B2B demand generation consultant for US and European teams. 8 years, $18M+ ad spend owned: ABM, paid media, attribution, AI automation." />
+<meta name="author" content="Arpit Baral" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<link rel="canonical" href="https://arpitbaral.com/" />
+<link rel="alternate" hreflang="en" href="https://arpitbaral.com/" />
+<link rel="alternate" hreflang="x-default" href="https://arpitbaral.com/" />
+
+<!-- OPEN GRAPH / SOCIAL METADATA -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arpitbaral.com/">
+<meta property="og:title" content="Arpit Baral — Fractional CMO &amp; B2B Demand Generation Consultant">
+<meta property="og:site_name" content="Arpit Baral">
+<meta property="og:locale" content="en_US">
+<meta property="og:description" content="Remote fractional CMO and B2B demand generation consultant for US and European teams. 8 years scaling B2B SaaS and marketplaces with $18M+ annual spend owned.">
+<meta property="og:image" content="https://arpitbaral.com/og-image.jpg">
+<meta property="og:image:alt" content="Arpit Baral — fractional CMO and B2B demand generation consultant">
+
+<!-- TWITTER -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:title" content="Arpit Baral — Fractional CMO &amp; B2B Demand Generation">
+<meta property="twitter:description" content="Growth engines engineered end-to-end for US and European B2B teams. $18M+ ad spend owner. Available as fractional CMO, consultant or remote VP of Growth.">
+<meta property="twitter:image" content="https://arpitbaral.com/og-image.jpg">
+
+<!-- FAVICON: CALIBRATION CROSSHAIR -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23F2F1EC'/><circle cx='16' cy='16' r='10' fill='none' stroke='%2315171A' stroke-width='1.5'/><path d='M16 2v8M16 22v8M2 16h8M22 16h8' stroke='%2315171A' stroke-width='1.5'/><circle cx='16' cy='16' r='3.5' fill='%232742D8'/></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
 <style>
-  :root {
-    --bg-canvas: #F8F7F4;
-    --bg-surface: #FFFFFF;
-    --bg-subtle: #F1EFEA;
-    --bg-dark: #141413;
-    --text-primary: #141413;
-    --text-secondary: #57554F;
-    --text-muted: #827F77;
-    --text-on-dark: #F8F7F4;
-    --border-light: rgba(20, 20, 19, 0.10);
-    --border-strong: rgba(20, 20, 19, 0.22);
-    --accent: #1E4D3B;
-    --accent-soft: rgba(30, 77, 59, 0.08);
-    --font-serif: 'Instrument Serif', Georgia, serif;
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
-  }
-
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    background-color: var(--bg-canvas);
-    color: var(--text-primary);
-    font-family: var(--font-sans);
-    -webkit-font-smoothing: antialiased;
-  }
-
-  body {
-    background-color: var(--bg-canvas);
-    color: var(--text-primary);
-    line-height: 1.55;
-    overflow-x: hidden;
-  }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  .container {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 0 28px;
-  }
-
-  /* Header */
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    background: rgba(248, 247, 244, 0.92);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--border-light);
-  }
-
-  .nav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 72px;
-    gap: 20px;
-  }
-
-  .brand {
-    font-family: var(--font-mono);
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    white-space: nowrap;
-  }
-
-  .brand-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--accent);
-    display: inline-block;
-  }
-
-  nav {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    flex-wrap: wrap;
-  }
-
-  nav a {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--text-secondary);
-    transition: color 0.18s ease;
-  }
-
-  nav a:hover {
-    color: var(--text-primary);
-  }
-
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    background: var(--bg-dark);
-    color: var(--text-on-dark);
-    font-family: var(--font-mono);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 12px 20px;
-    border-radius: 999px;
-    border: 1px solid var(--bg-dark);
-    cursor: pointer;
-    transition: all 0.2s ease;
-    white-space: nowrap;
-  }
-
-  .btn-primary:hover {
-    background: var(--accent);
-    border-color: var(--accent);
-    transform: translateY(-1px);
-  }
-
-  .btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    background: var(--bg-surface);
-    color: var(--text-primary);
-    font-family: var(--font-mono);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    padding: 12px 20px;
-    border-radius: 999px;
-    border: 1px solid var(--border-strong);
-    cursor: pointer;
-    transition: all 0.2s ease;
-    white-space: nowrap;
-  }
-
-  .btn-secondary:hover {
-    border-color: var(--text-primary);
-    background: var(--bg-subtle);
-  }
-
-  /* Hero */
-  .hero {
-    padding: 76px 0 64px;
-    border-bottom: 1px solid var(--border-light);
-  }
-
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.35fr 0.65fr;
-    gap: 44px;
-    align-items: end;
-  }
-
-  .eyebrow {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 18px;
-    display: block;
-  }
-
-  h1 {
-    font-family: var(--font-serif);
-    font-size: clamp(46px, 6.2vw, 82px);
-    line-height: 1.02;
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    color: var(--text-primary);
-    margin-bottom: 24px;
-  }
-
-  h1 em {
-    font-style: italic;
-    color: var(--accent);
-  }
-
-  .hero-lead {
-    font-size: 18px;
-    line-height: 1.6;
-    color: var(--text-secondary);
-    max-width: 600px;
-    margin-bottom: 32px;
-  }
-
-  .hero-actions {
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-  }
-
-  .hero-aside {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-light);
-    border-radius: 16px;
-    padding: 24px;
-  }
-
-  .aside-label {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-muted);
-    margin-bottom: 14px;
-    display: block;
-  }
-
-  .aside-stat {
-    padding: 12px 0;
-    border-bottom: 1px solid var(--border-light);
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-  }
-
-  .aside-stat:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-  }
-
-  .aside-stat-val {
-    font-family: var(--font-mono);
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--text-primary);
-  }
-
-  .aside-stat-desc {
-    font-size: 13px;
-    color: var(--text-secondary);
-    text-align: right;
-  }
-
-  /* Logo Strip */
-  .logos-section {
-    padding: 36px 0;
-    border-bottom: 1px solid var(--border-light);
-    background: var(--bg-surface);
-  }
-
-  .logos-caption {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--text-muted);
-    margin-bottom: 18px;
-    text-align: center;
-  }
-
-  .logos-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 12px 28px;
-  }
-
-  .logo-pill {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--text-secondary);
-    padding: 8px 14px;
-    border-radius: 8px;
-    background: var(--bg-canvas);
-    border: 1px solid var(--border-light);
-  }
-
-  /* Section Shared */
-  section.content-section {
-    padding: 76px 0;
-    border-bottom: 1px solid var(--border-light);
-  }
-
-  .section-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    gap: 24px;
-    margin-bottom: 40px;
-    flex-wrap: wrap;
-  }
-
-  h2 {
-    font-family: var(--font-serif);
-    font-size: clamp(34px, 4.2vw, 52px);
-    line-height: 1.08;
-    font-weight: 400;
-    letter-spacing: -0.015em;
-  }
-
-  .section-sub {
-    max-width: 440px;
-    font-size: 15px;
-    color: var(--text-secondary);
-  }
-
-  /* Playbook / Pillars */
-  .grid-3 {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-  }
-
-  .card {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-light);
-    border-radius: 16px;
-    padding: 28px;
-    transition: border-color 0.2s ease, transform 0.2s ease;
-  }
-
-  .card:hover {
-    border-color: var(--border-strong);
-    transform: translateY(-2px);
-  }
-
-  .card-num {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--accent);
-    margin-bottom: 14px;
-    display: block;
-  }
-
-  .card h3 {
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    letter-spacing: -0.01em;
-  }
-
-  .card p {
-    font-size: 14.5px;
-    color: var(--text-secondary);
-    line-height: 1.6;
-  }
-
-  /* Capabilities */
-  .cap-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-  }
-
-  .cap-item {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-light);
-    border-radius: 14px;
-    padding: 22px 24px;
-  }
-
-  .cap-tag {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--accent);
-    background: var(--accent-soft);
-    padding: 4px 10px;
-    border-radius: 999px;
-    display: inline-block;
-    margin-bottom: 10px;
-  }
-
-  .cap-item h3 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 6px;
-  }
-
-  .cap-item p {
-    font-size: 14px;
-    color: var(--text-secondary);
-  }
-
-  /* Track Record */
-  .track-table {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-light);
-    border-radius: 16px;
-    overflow: hidden;
-  }
-
-  .track-row {
-    display: grid;
-    grid-template-columns: 1.1fr 1.2fr 1.7fr;
-    gap: 20px;
-    padding: 20px 26px;
-    border-bottom: 1px solid var(--border-light);
-    align-items: center;
-  }
-
-  .track-row:last-child {
-    border-bottom: none;
-  }
-
-  .track-org {
-    font-weight: 600;
-    font-size: 15px;
-  }
-
-  .track-role {
-    font-family: var(--font-mono);
-    font-size: 12.5px;
-    color: var(--text-secondary);
-  }
-
-  .track-impact {
-    font-size: 14px;
-    color: var(--text-secondary);
-  }
-
-  /* About */
-  .about-box {
-    background: var(--bg-surface);
-    border: 1px solid var(--border-light);
-    border-radius: 18px;
-    padding: 36px;
-    display: grid;
-    grid-template-columns: 1.4fr 1fr;
-    gap: 36px;
-    align-items: start;
-  }
-
-  .about-box p {
-    font-size: 15.5px;
-    color: var(--text-secondary);
-    margin-bottom: 16px;
-  }
-
-  .about-box p:last-child {
-    margin-bottom: 0;
-  }
-
-  .about-meta {
-    background: var(--bg-canvas);
-    border: 1px solid var(--border-light);
-    border-radius: 12px;
-    padding: 22px;
-  }
-
-  .about-meta-item {
-    margin-bottom: 14px;
-  }
-
-  .about-meta-item:last-child {
-    margin-bottom: 0;
-  }
-
-  .about-meta-label {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-muted);
-    display: block;
-    margin-bottom: 3px;
-  }
-
-  .about-meta-val {
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--text-primary);
-  }
-
-  /* Footer */
-  footer {
-    background: var(--bg-dark);
-    color: var(--text-on-dark);
-    padding: 56px 0 36px;
-  }
-
-  .footer-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 32px;
-    padding-bottom: 36px;
-    border-bottom: 1px solid rgba(248, 247, 244, 0.14);
-    flex-wrap: wrap;
-  }
-
-  .footer-title {
-    font-family: var(--font-serif);
-    font-size: clamp(32px, 4vw, 46px);
-    line-height: 1.08;
-    font-weight: 400;
-    max-width: 520px;
-  }
-
-  .footer-links {
-    display: flex;
-    gap: 24px;
-    flex-wrap: wrap;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
-
-  .footer-links a {
-    color: rgba(248, 247, 244, 0.78);
-  }
-
-  .footer-links a:hover {
-    color: #FFFFFF;
-  }
-
-  .footer-bottom {
-    padding-top: 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: rgba(248, 247, 244, 0.65);
-  }
-
-  .footer-pillars {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-  }
-
-  @media (max-width: 900px) {
-    .hero-grid,
-    .grid-3,
-    .cap-list,
-    .about-box,
-    .track-row {
-      grid-template-columns: 1fr;
-    }
-
-    nav {
-      gap: 14px;
-    }
-
-    .hero {
-      padding: 52px 0 44px;
-    }
-  }
+/* ============================================================
+   ARPIT BARAL — CALIBRATION DOSSIER
+   Palette: paper / ink / ultramarine / highlighter
+   ============================================================ */
+:root{
+  --paper:   #F2F1EC;
+  --panel:   #FBFAF7;
+  --panel-2: #ECEAE2;
+  --ink:     #15171A;
+  --ink-70:  rgba(21,23,26,.70);
+  --ink-55:  rgba(21,23,26,.55);
+  --ink-35:  rgba(21,23,26,.35);
+  --line:    #D9D6CC;
+  --line-soft: #E5E3DA;
+  --blue:    #2742D8;
+  --blue-soft: rgba(39,66,216,.08);
+  --mark:    #FFE34D;
+  --radius:  2px;
+  --max:     1180px;
+  --font-d:  'Archivo', system-ui, sans-serif;
+  --font-m:  'IBM Plex Mono', ui-monospace, monospace;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{
+  background:
+    linear-gradient(rgba(21,23,26,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21,23,26,.028) 1px, transparent 1px),
+    var(--paper);
+  background-size: 36px 36px, 36px 36px, auto;
+  color: var(--ink);
+  font-family: var(--font-d);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection{ background: var(--mark); color: var(--ink); }
+
+a{ color: inherit; text-decoration: none; }
+button{ font-family: inherit; cursor: pointer; }
+img{ max-width: 100%; display: block; }
+ul{ list-style: none; }
+
+:focus-visible{ outline: 2px solid var(--blue); outline-offset: 3px; }
+
+.wrap{ max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+@media(min-width:768px){ .wrap{ padding: 0 40px; } }
+
+/* ---------- type utilities ---------- */
+.mono{
+  font-family: var(--font-m);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.eyebrow{
+  font-family: var(--font-m);
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--blue);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+.eyebrow::before{
+  content:"";
+  width: 22px; height: 1px;
+  background: var(--blue);
+}
+h2.section-title{
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.02;
+  font-size: clamp(2rem, 5.4vw, 3.6rem);
+  margin-top: 18px;
+}
+.hl{ /* highlighter pass over key figures */
+  background: linear-gradient(transparent 52%, var(--mark) 52%, var(--mark) 94%, transparent 94%);
+  padding: 0 .08em;
+}
+
+/* ---------- ruler / calibration devices ---------- */
+.ruler{
+  height: 14px;
+  background:
+    repeating-linear-gradient(90deg,
+      var(--ink-35) 0, var(--ink-35) 1px,
+      transparent 1px, transparent 9px),
+    repeating-linear-gradient(90deg,
+      var(--ink) 0, var(--ink) 1px,
+      transparent 1px, transparent 90px);
+  background-size: auto 7px, auto 14px;
+  background-repeat: repeat-x;
+  background-position: bottom left, bottom left;
+  opacity: .5;
+}
+
+/* engineering dimension line:  |——— label ———| */
+.dim{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+  margin-top: 10px;
+}
+.dim::before, .dim::after{
+  content:"";
+  flex:1;
+  height: 7px;
+  border-bottom: 1px solid var(--ink-35);
+}
+.dim::before{ border-left: 1px solid var(--ink-35); }
+.dim::after{ border-right: 1px solid var(--ink-35); }
+
+/* registration crop-marks on cards */
+.card{
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: transform .35s cubic-bezier(.2,1,.3,1), border-color .35s ease, box-shadow .35s ease;
+}
+.card::before, .card::after{
+  content:"";
+  position:absolute;
+  width: 12px; height: 12px;
+  pointer-events:none;
+  transition: border-color .35s ease;
+}
+.card::before{
+  top: -5px; left: -5px;
+  border-top: 1.5px solid var(--ink);
+  border-left: 1.5px solid var(--ink);
+}
+.card::after{
+  bottom: -5px; right: -5px;
+  border-bottom: 1.5px solid var(--ink);
+  border-right: 1.5px solid var(--ink);
+}
+.card:hover{
+  transform: translateY(-4px);
+  border-color: var(--ink);
+  box-shadow: 6px 6px 0 rgba(21,23,26,.06);
+}
+.card:hover::before, .card:hover::after{ border-color: var(--blue); }
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap: 10px;
+  padding: 15px 30px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -.01em;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--ink);
+  transition: transform .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.btn-primary{
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-primary:hover{
+  background: var(--blue);
+  border-color: var(--blue);
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 rgba(39,66,216,.18);
+}
+.btn-ghost{
+  background: transparent;
+  color: var(--ink);
+}
+.btn-ghost:hover{
+  background: var(--blue-soft);
+  border-color: var(--blue);
+  color: var(--blue);
+  transform: translateY(-2px);
+}
+
+/* ---------- chips / badges ---------- */
+.badge{
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  color: var(--ink-70);
+  border-radius: var(--radius);
+  white-space: nowrap;
+}
+.chip{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink-70);
+  border-radius: 999px;
+}
+
+/* ---------- nav ---------- */
+header.site{
+  position: fixed;
+  top:0; left:0; right:0;
+  z-index: 60;
+  background: rgba(242,241,236,.88);
+  backdrop-filter: blur(10px) saturate(140%);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 14px 24px;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+@media(min-width:768px){ .nav-inner{ padding: 14px 40px; } }
+.brand{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  font-size: 17px;
+}
+.brand svg{ transition: transform .6s cubic-bezier(.2,1,.3,1); }
+.brand:hover svg{ transform: rotate(90deg); }
+nav.links{ display:none; gap: 30px; }
+@media(min-width:880px){ nav.links{ display:flex; } }
+nav.links a{
+  font-family: var(--font-m);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+nav.links a:hover{ color: var(--blue); border-color: var(--blue); }
+.nav-cta{
+  display:none;
+  padding: 9px 20px;
+  font-size: 13px;
+}
+@media(min-width:640px){ .nav-cta{ display:inline-flex; } }
+.menu-btn{
+  display:inline-flex;
+  background: none;
+  border: none;
+  padding: 8px;
+  color: var(--ink);
+}
+@media(min-width:880px){ .menu-btn{ display:none; } }
+
+/* mobile menu */
+#mobileMenu{
+  display:none;
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: var(--paper);
+  padding: 96px 24px 32px;
+  flex-direction: column;
+}
+#mobileMenu.active{ display:flex; }
+#mobileMenu nav{ display:flex; flex-direction:column; gap: 6px; }
+#mobileMenu nav a{
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line-soft);
+  display:flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+#mobileMenu nav a span{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .14em;
+  color: var(--ink-35);
+}
+#mobileMenu .btn{ margin-top:auto; width:100%; padding: 18px; font-size: 17px; }
+
+/* ---------- hero ---------- */
+.hero{
+  padding: 150px 0 64px;
+}
+@media(min-width:768px){ .hero{ padding: 200px 0 90px; } }
+.hero h1{
+  font-weight: 900;
+  letter-spacing: -.045em;
+  line-height: .98;
+  font-size: clamp(2.7rem, 9vw, 6.4rem);
+  margin-top: 24px;
+  max-width: 14ch;
+}
+.hero h1 .u-dim{
+  position: relative;
+  display: inline-block;
+  color: var(--blue);
+}
+.hero h1 .u-dim::after{
+  content:"";
+  position:absolute;
+  left: 0; right: 0;
+  bottom: -.08em;
+  height: 8px;
+  border-left: 1.5px solid var(--blue);
+  border-right: 1.5px solid var(--blue);
+  border-bottom: 1.5px solid var(--blue);
+}
+.hero p.lede{
+  margin-top: 32px;
+  max-width: 56ch;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  color: var(--ink-70);
+  line-height: 1.65;
+}
+.hero p.lede strong{ color: var(--ink); font-weight: 700; }
+.hero-actions{
+  margin-top: 40px;
+  display:flex;
+  flex-wrap:wrap;
+  gap: 14px;
+}
+@media(max-width:560px){ .hero-actions .btn{ width:100%; } }
+
+.live-dot{
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+  display:inline-block;
+  animation: pulse 2s ease infinite;
+}
+@keyframes pulse{ 0%,100%{ opacity:1 } 50%{ opacity:.3 } }
+
+/* stat strip */
+.stats{
+  margin-top: 72px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--ink);
+  background: var(--panel);
+}
+@media(min-width:900px){ .stats{ grid-template-columns: repeat(4,1fr); } }
+.stat{
+  padding: 26px 22px 20px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.stat:last-child{ border-right:none; }
+@media(min-width:900px){ .stat{ border-bottom:none; padding: 32px 28px 24px; } }
+@media(max-width:899px){ .stat:nth-child(2n){ border-right:none; } .stat:nth-child(n+3){ border-bottom:none; } }
+.stat .val{
+  font-weight: 800;
+  letter-spacing: -.03em;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1;
+}
+
+/* ---------- company ruler marquee ---------- */
+.strip{
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--panel);
+  overflow: hidden;
+  padding: 0;
+}
+.strip .ruler{ opacity:.35; }
+.marquee-outer{ overflow:hidden; }
+.marquee{
+  display:flex;
+  align-items:center;
+  gap: 0;
+  width: max-content;
+  animation: scroll 50s linear infinite;
+  padding: 18px 0;
+}
+.marquee span.co{
+  font-family: var(--font-m);
+  font-size: 13px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+  padding: 0 34px;
+  white-space: nowrap;
+}
+.marquee span.tick{
+  width:1px; height: 22px;
+  background: var(--ink-35);
+  flex: none;
+}
+@keyframes scroll{ from{ transform:translateX(0) } to{ transform:translateX(-50%) } }
+
+/* ---------- sections ---------- */
+section.block{ padding: 84px 0; }
+@media(min-width:768px){ section.block{ padding: 120px 0; } }
+.section-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap: 28px;
+  margin-bottom: 56px;
+}
+.section-head p.note{
+  max-width: 44ch;
+  color: var(--ink-55);
+  font-size: 15px;
+}
+
+/* ---------- impact grid ---------- */
+.impact-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+@media(min-width:900px){
+  .impact-grid{ grid-template-columns: repeat(3,1fr); }
+  .span-2{ grid-column: span 2; }
+}
+.case{
+  padding: 28px;
+  display:flex;
+  flex-direction:column;
+}
+@media(min-width:768px){ .case{ padding: 36px; } }
+.case .meta{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  flex-wrap:wrap;
+  margin-bottom: 20px;
+}
+.case h3{
+  font-weight: 800;
+  letter-spacing: -.03em;
+  line-height: 1.12;
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+}
+.case p{
+  margin-top: 14px;
+  color: var(--ink-70);
+  font-size: 15px;
+}
+.case .tools{
+  margin-top: 22px;
+  display:flex;
+  align-items:center;
+  gap: 14px;
+  flex-wrap:wrap;
+}
+.method-link{
+  background:none;
+  border:none;
+  font-family: var(--font-m);
+  font-size: 10.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--blue);
+  border-bottom: 1px solid rgba(39,66,216,.35);
+  padding: 0 0 3px;
+  transition: border-color .2s;
+}
+.method-link:hover{ border-color: var(--blue); }
+.readout{
+  margin-top: auto;
+  padding-top: 26px;
+}
+.readout .panel{
+  border: 1px solid var(--line);
+  background: var(--paper);
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+}
+.readout .cell{
+  padding: 20px 16px;
+  text-align: center;
+}
+.readout .cell + .cell{ border-left: 1px solid var(--line); }
+.readout .cell .v{
+  font-weight: 800;
+  letter-spacing: -.02em;
+  font-size: clamp(1.3rem, 2.6vw, 1.8rem);
+}
+.readout .cell .l{
+  font-family: var(--font-m);
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+  margin-top: 7px;
+  line-height: 1.5;
+}
+.readout .panel-top{
+  border:1px solid var(--line);
+  border-bottom:none;
+  background: var(--panel-2);
+  padding: 8px 16px;
+  font-family: var(--font-m);
+  font-size: 9px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+}
+
+/* ---------- playbook ---------- */
+.play-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+@media(min-width:680px){ .play-grid{ grid-template-columns: repeat(2,1fr); } }
+@media(min-width:1000px){ .play-grid{ grid-template-columns: repeat(3,1fr); } }
+.play{
+  padding: 32px 28px;
+}
+.play .idx{
+  font-family: var(--font-m);
+  font-size: 11px;
+  letter-spacing: .14em;
+  color: var(--blue);
+  font-weight: 600;
+}
+.play h3{
+  margin-top: 16px;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  font-size: 1.3rem;
+}
+.play .quote{
+  margin-top: 14px;
+  padding-left: 14px;
+  border-left: 2px solid var(--mark);
+  font-style: italic;
+  color: var(--ink-55);
+  font-size: 13.5px;
+}
+.play .body{
+  margin-top: 14px;
+  color: var(--ink-70);
+  font-size: 14.5px;
+}
+
+/* ---------- capabilities ---------- */
+.cap-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+@media(min-width:680px){ .cap-grid{ grid-template-columns: repeat(3,1fr); } }
+.cap{ padding: 32px 28px; }
+.cap .icon{
+  width: 42px; height: 42px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  display:grid;
+  place-items:center;
+  color: var(--blue);
+  margin-bottom: 22px;
+  background: var(--paper);
+}
+.cap h3{
+  font-weight: 800;
+  letter-spacing: -.02em;
+  font-size: 1.2rem;
+}
+.cap p{
+  margin-top: 12px;
+  color: var(--ink-70);
+  font-size: 14.5px;
+}
+
+/* ---------- experience ---------- */
+.exp-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+@media(min-width:900px){
+  .exp-grid{ grid-template-columns: repeat(3,1fr); }
+  .exp-main{ grid-column: span 2; grid-row: span 2; }
+  .exp-wide{ grid-column: span 2; }
+}
+.exp{
+  padding: 30px 28px;
+  height: 100%;
+  display:flex;
+  flex-direction:column;
+}
+@media(min-width:768px){ .exp{ padding: 36px; } }
+.exp .head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  flex-wrap:wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.exp h3{
+  font-weight: 800;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  transition: color .3s;
+}
+.exp:hover h3{ color: var(--blue); }
+.exp .role{
+  font-weight: 600;
+  font-size: 14.5px;
+  margin-top: 3px;
+}
+.exp .when{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+  margin-top: 5px;
+}
+.exp .badges{ display:flex; gap:7px; flex-wrap:wrap; }
+.exp ul{ margin-top: 4px; }
+.exp ul li{
+  position: relative;
+  padding-left: 18px;
+  color: var(--ink-70);
+  font-size: 14px;
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+.exp ul li::before{
+  content:"+";
+  position:absolute;
+  left:0;
+  color: var(--blue);
+  font-family: var(--font-m);
+  font-weight: 600;
+}
+.sub-role{
+  padding-left: 20px;
+  border-left: 1.5px solid var(--line);
+  margin-top: 28px;
+}
+.sub-role:first-of-type{ margin-top: 0; }
+.sub-role .sr-head{
+  display:flex;
+  justify-content:space-between;
+  align-items: baseline;
+  flex-wrap:wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.sub-role h4{
+  font-weight: 700;
+  letter-spacing: -.015em;
+  font-size: 1.05rem;
+}
+.exp .two-col{
+  display:grid;
+  gap: 0 32px;
+}
+@media(min-width:680px){ .exp .two-col{ grid-template-columns: 1fr 1fr; } }
+
+/* ---------- about ---------- */
+.about-grid{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+@media(min-width:980px){ .about-grid{ grid-template-columns: 5fr 7fr; gap: 72px; } }
+.portrait{
+  position: relative;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.portrait .frame{
+  aspect-ratio: 4/5;
+  border: 1.5px solid var(--ink);
+  background: var(--panel-2);
+  overflow:hidden;
+  position: relative;
+}
+.portrait img{
+  width:100%; height:100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.08);
+  transition: filter .7s ease;
+}
+.portrait .frame:hover img{ filter: grayscale(0) contrast(1); }
+.portrait .caption{
+  position:absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  font-family: var(--font-m);
+  font-size: 9px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  white-space: nowrap;
+}
+.philosophy{
+  margin-top: 28px;
+  border-left: 2px solid var(--mark);
+  padding-left: 20px;
+}
+.philosophy .ph-label{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 600;
+  display:block;
+  margin-bottom: 8px;
+}
+.philosophy p{
+  font-style: italic;
+  color: var(--ink-70);
+  font-size: 14.5px;
+}
+.about-copy p.body{
+  margin-top: 28px;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  color: var(--ink-70);
+  max-width: 58ch;
+}
+.testimonial{
+  margin-top: 30px;
+  padding: 24px 26px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.testimonial p.q{ font-style: italic; font-size: 15.5px; }
+.testimonial p.who{
+  margin-top: 12px;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+}
+.facts{
+  margin-top: 36px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+@media(min-width:560px){ .facts{ grid-template-columns: 1fr 1fr; } }
+.facts .k{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+  margin-bottom: 5px;
+}
+.facts .v{ font-weight: 600; font-size: 15px; }
+
+/* ---------- contact ---------- */
+.contact{
+  text-align:center;
+  padding: 110px 0 130px;
+}
+.contact h2{
+  font-weight: 900;
+  letter-spacing: -.045em;
+  line-height: 1.02;
+  font-size: clamp(2.4rem, 7.5vw, 5.4rem);
+  margin-top: 22px;
+}
+.contact .actions{
+  margin-top: 48px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap: 16px;
+}
+@media(max-width:560px){ .contact .actions .btn{ width:100%; } }
+.contact .tags{
+  margin-top: 56px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap: 14px 40px;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .26em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+}
+.contact .tags div{ display:flex; align-items:center; gap:9px; }
+.contact .tags i{
+  width:7px; height:7px;
+  background: var(--blue);
+  display:inline-block;
+}
+
+/* ---------- footer ---------- */
+footer.site{
+  border-top: 1px solid var(--ink);
+  padding: 34px 0;
+}
+.foot-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 14px;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+}
+@media(min-width:768px){
+  .foot-inner{ flex-direction:row; justify-content:space-between; }
+}
+.foot-inner .left{ display:flex; align-items:center; gap:12px; }
+
+/* ---------- modals ---------- */
+.modal-wrapper{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:100;
+  align-items:center;
+  justify-content:center;
+  padding: 16px;
+}
+.modal-wrapper.active{ display:flex; }
+.modal-backdrop{
+  position:absolute;
+  inset:0;
+  background: rgba(21,23,26,.45);
+  backdrop-filter: blur(6px);
+}
+.modal-container{
+  position:relative;
+  width:100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y:auto;
+  background: var(--panel);
+  border: 1.5px solid var(--ink);
+  padding: 32px 28px;
+  box-shadow: 10px 10px 0 rgba(21,23,26,.12);
+}
+.modal-container.wide{ max-width: 680px; }
+@media(min-width:768px){ .modal-container{ padding: 44px 42px; } }
+.modal-close{
+  position:absolute;
+  top: 18px; right: 18px;
+  background:none;
+  border:none;
+  color: var(--ink-35);
+  transition: color .2s;
+  padding: 6px;
+}
+.modal-close:hover{ color: var(--ink); }
+.modal-container h3{
+  font-weight: 800;
+  letter-spacing: -.03em;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  margin-bottom: 8px;
+  padding-right: 36px;
+}
+.modal-sub{
+  color: var(--ink-55);
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+.email-option{
+  display:flex;
+  align-items:center;
+  gap: 16px;
+  width:100%;
+  padding: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+  transition: border-color .2s, transform .2s;
+  text-align:left;
+}
+.email-option:hover{ border-color: var(--blue); transform: translateX(3px); }
+.email-option .ic{
+  width: 44px; height: 44px;
+  border: 1px solid var(--line);
+  display:grid;
+  place-items:center;
+  background: var(--panel);
+  flex:none;
+}
+.email-option .name{ font-weight: 700; font-size: 15px; }
+.email-option .sub{
+  font-family: var(--font-m);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+  margin-top: 2px;
+}
+.email-option .arr{
+  margin-left:auto;
+  color: var(--ink-35);
+  transition: color .2s, transform .2s;
+}
+.email-option:hover .arr{ color: var(--blue); transform: translateX(3px); }
+.copy-btn{
+  width:100%;
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px dashed var(--ink-35);
+  background: transparent;
+  font-family: var(--font-m);
+  font-size: 11px;
+  letter-spacing: .08em;
+  color: var(--ink-70);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap: 10px;
+  transition: border-color .2s, color .2s;
+}
+.copy-btn:hover{ border-color: var(--blue); color: var(--blue); }
+
+/* methodology modal sections */
+.logic-step{ margin-bottom: 28px; }
+.logic-step:last-child{ margin-bottom: 0; }
+.logic-step .lbl{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 600;
+  display:inline-block;
+  border-bottom: 1px solid rgba(39,66,216,.3);
+  padding-bottom: 4px;
+  margin-bottom: 12px;
+}
+.logic-step p{
+  color: var(--ink-70);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.logic-step.result p{
+  color: var(--ink);
+  font-weight: 600;
+  background: linear-gradient(transparent 60%, rgba(255,227,77,.55) 60%, rgba(255,227,77,.55) 95%, transparent 95%);
+  display:inline;
+}
+
+/* ---------- reveal ---------- */
+.reveal{
+  opacity:0;
+  transform: translateY(22px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.in{ opacity:1; transform:none; }
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation: none !important; transition: none !important; }
+  .reveal{ opacity:1; transform:none; }
+  html{ scroll-behavior:auto; }
+}
+
+/* ============================================================
+   ADDITIONS — discoverability sections (same tokens, no overrides)
+   ============================================================ */
+#mobileMenu{ overflow-y:auto; }
+.chip-row{
+  margin-top: 28px;
+  display:flex;
+  flex-wrap:wrap;
+  gap: 10px;
+}
+.hero-actions + .chip-row{ margin-top: 32px; }
+.service-tags{
+  margin-top: 20px;
+  display:flex;
+  flex-wrap:wrap;
+  gap: 7px;
+}
+.reach{
+  margin-top: 48px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+  display:grid;
+  gap: 22px;
+}
+@media(min-width:768px){ .reach{ grid-template-columns: 1fr 1fr; gap: 40px; } }
+.reach .k{
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+  margin-bottom: 12px;
+}
+.reach .chip-row{ margin-top: 0; }
+.faq{ border-top: 1px solid var(--ink); }
+.faq details{ border-bottom: 1px solid var(--line); }
+.faq summary{
+  list-style: none;
+  cursor: pointer;
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap: 24px;
+  padding: 24px 0;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  transition: color .2s;
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::after{
+  content:"+";
+  flex:none;
+  font-family: var(--font-m);
+  font-weight: 600;
+  color: var(--blue);
+  transition: transform .25s ease;
+}
+.faq details[open] summary::after{ transform: rotate(45deg); }
+.faq summary:hover{ color: var(--blue); }
+.faq .ans{
+  padding: 0 0 28px;
+  max-width: 72ch;
+  color: var(--ink-70);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+.contact-note{
+  margin: 28px auto 0;
+  max-width: 58ch;
+  color: var(--ink-70);
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.65;
+}
+.contact-note a{ color: var(--blue); border-bottom: 1px solid rgba(39,66,216,.35); }
+.contact-note a:hover{ border-color: var(--blue); }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://arpitbaral.com/#website",
+      "url": "https://arpitbaral.com/",
+      "name": "Arpit Baral — Fractional CMO & B2B Demand Generation",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://arpitbaral.com/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://arpitbaral.com/#profilepage",
+      "url": "https://arpitbaral.com/",
+      "name": "Arpit Baral — Fractional CMO & B2B Demand Generation Consultant",
+      "isPartOf": {
+        "@id": "https://arpitbaral.com/#website"
+      },
+      "about": {
+        "@id": "https://arpitbaral.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://arpitbaral.com/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://arpitbaral.com/#person",
+      "name": "Arpit Baral",
+      "url": "https://arpitbaral.com/",
+      "image": "https://arpitbaral.com/og-image.jpg",
+      "jobTitle": "Fractional CMO, B2B Demand Generation Consultant and Performance Marketing Leader",
+      "description": "B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience and $18M+ in annual ad spend owned across the US, UK, MENA and APAC.",
+      "email": "mailto:baralarpit999@gmail.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/arpit-baral01"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gurgaon",
+        "addressRegion": "Haryana",
+        "addressCountry": "IN"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Management Indore"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Amity University"
+        }
+      ],
+      "knowsAbout": [
+        "Fractional CMO",
+        "B2B demand generation",
+        "Account-based marketing",
+        "Performance marketing",
+        "Google Ads",
+        "LinkedIn Ads",
+        "Multi-touch attribution",
+        "Marketing analytics",
+        "MarTech architecture",
+        "Customer data platforms",
+        "RFM segmentation",
+        "AI marketing agents",
+        "Claude API",
+        "B2B SaaS marketing"
+      ],
+      "knowsLanguage": "en"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://arpitbaral.com/#service",
+      "name": "Arpit Baral — Fractional CMO & B2B Demand Generation",
+      "url": "https://arpitbaral.com/",
+      "image": "https://arpitbaral.com/og-image.jpg",
+      "email": "baralarpit999@gmail.com",
+      "founder": {
+        "@id": "https://arpitbaral.com/#person"
+      },
+      "description": "Remote fractional CMO, B2B demand generation and performance marketing consulting for US and European companies.",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Gurgaon",
+        "addressRegion": "Haryana",
+        "addressCountry": "IN"
+      },
+      "serviceType": [
+        "Fractional CMO",
+        "B2B Demand Generation",
+        "Paid Media & Account-Based Marketing",
+        "Marketing Attribution & Analytics",
+        "MarTech & CDP Architecture",
+        "AI Marketing Automation"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Marketing services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fractional CMO",
+              "description": "Part-time senior marketing leadership for B2B companies: strategy, budget, team direction and pipeline reporting.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Demand Generation",
+              "description": "Pipeline-focused demand generation: ICP and TAM definition, paid and outbound alignment, MQL-to-SQL optimization.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Paid Media & Account-Based Marketing",
+              "description": "Google Ads, LinkedIn Ads, Meta and DV360 programs with tCPA/tROAS automation and scaled ABM frameworks.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Marketing Attribution & Analytics",
+              "description": "Multi-touch attribution, incrementality, GA4, Power BI/Looker reporting and RFM segmentation.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MarTech & CDP Architecture",
+              "description": "Marketing technology stack design, CDP integration and CRM automation.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Marketing Automation",
+              "description": "Custom AI agents on the Claude API and Python pipelines that compress analyst decision cycles.",
+              "provider": {
+                "@id": "https://arpitbaral.com/#person"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://arpitbaral.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Arpit Baral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned more than $18M in annual ad spend, holds a PGP from IIM Indore and a B.Tech in Nanotechnology, and works remotely with US and European teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a fractional CMO do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fractional CMO provides senior marketing leadership on a part-time or retainer basis. That typically means setting positioning and channel strategy, owning the budget and pipeline targets, directing the team or agencies, and reporting results to founders or the board. It suits B2B companies that need CMO-level direction but are not ready for a full-time executive hire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a B2B company hire a fractional CMO instead of an agency or a full-time CMO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hire a fractional CMO when you need strategy, measurement and accountability more than extra execution capacity. An agency executes; a fractional CMO decides what to execute and why. Arpit works with a low-agency model: the SQL, scripts and creative strategy are built to be owned by your team, so the knowledge stays in-house."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What B2B demand generation services do you offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ICP and TAM definition, account-based marketing (ABM), paid media across Google Ads, LinkedIn Ads, Meta and DV360, funnel and MQL-to-SQL optimization, multi-touch attribution, marketing analytics, MarTech and CDP architecture, and AI-driven marketing automation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with US and European companies remotely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Arpit works fully remotely and has run growth programs across the US, UK, MENA and APAC. Meeting windows are aligned to your team's time zone, and reporting is metric-led and can run asynchronously."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What results have you delivered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Owned $18M+ in annual ad spend. Rebuilt multi-touch attribution and shifted about 22% of budget to upper-funnel channels, with a 28% CPA improvement. Cut a target account market by 40% while SQL rates rose. Reduced D2C media wastage by 25% through RFM segmentation. Built production AI agents on the Claude API that reclaim about 15 hours of analyst work per week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which industries, channels and tools do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Industries: B2B SaaS, marketplaces, e-commerce and D2C. Channels: Google Search and Display, LinkedIn, Meta and programmatic (DV360). Tools: GA4, Firebase, Power BI, Looker, Python, R, Zoho and the Claude API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email baralarpit999@gmail.com or message Arpit on LinkedIn with your goals, current channels and rough budget. The best first step is a short conversation about your funnel, spend and measurement gaps, so the right engagement model (fractional, project or full-time) is clear."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
-<header>
-  <div class="container nav-inner">
-    <a href="#" class="brand">
-      <span class="brand-dot"></span>
-      <span>arpit.baral</span>
+<!-- NAV -->
+<header class="site">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Arpit Baral — home">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" stroke="#15171A" stroke-width="1.5"/>
+        <path d="M16 1v7M16 24v7M1 16h7M24 16h7" stroke="#15171A" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="3.5" fill="#2742D8"/>
+      </svg>
+      <span>arpit<span style="color:var(--blue)">.</span>baral</span>
     </a>
-    <nav>
+
+    <nav class="links" aria-label="Primary">
       <a href="#impact">Impact</a>
       <a href="#playbook">Playbook</a>
       <a href="#capabilities">Capabilities</a>
-      <a href="#track-record">Track Record</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
       <a href="#about">About</a>
     </nav>
-    <a href="#contact" class="btn-primary">Book fractional call</a>
+
+    <div style="display:flex;align-items:center;gap:12px;">
+      <button onclick="openEmailModal()" class="btn btn-primary nav-cta">Get in touch</button>
+      <button onclick="toggleMobileMenu()" aria-label="Toggle menu" class="menu-btn">
+        <svg id="menuIcon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero" id="impact">
-    <div class="container hero-grid">
-      <div>
-        <span class="eyebrow">2026 Fractional Growth &amp; Advisory</span>
-        <h1>Growth engineering built on <em>scientific rigor</em> and clean data.</h1>
-        <p class="hero-lead">
-          Fractional growth leadership, paid acquisition systems, analytics architecture, and automation workflows for high-velocity teams scaling across B2B and consumer markets.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn-primary">Book fractional call</a>
-          <a href="#playbook" class="btn-secondary">Explore playbook</a>
-        </div>
-      </div>
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <nav aria-label="Mobile">
+    <a href="#impact" onclick="toggleMobileMenu()">Impact <span>01</span></a>
+    <a href="#playbook" onclick="toggleMobileMenu()">Playbook <span>02</span></a>
+    <a href="#capabilities" onclick="toggleMobileMenu()">Capabilities <span>03</span></a>
+    <a href="#services" onclick="toggleMobileMenu()">Services <span>+</span></a>
+    <a href="#experience" onclick="toggleMobileMenu()">Experience <span>04</span></a>
+    <a href="#about" onclick="toggleMobileMenu()">About <span>05</span></a>
+  </nav>
+  <button onclick="openEmailModal(); toggleMobileMenu();" class="btn btn-primary">Let's talk</button>
+</div>
 
-      <aside class="hero-aside" aria-label="Key operating principles">
-        <span class="aside-label">Operating Standard</span>
-        <div class="aside-stat">
-          <span class="aside-stat-val">01</span>
-          <span class="aside-stat-desc">Scientific Rigor in testing &amp; attribution</span>
-        </div>
-        <div class="aside-stat">
-          <span class="aside-stat-val">02</span>
-          <span class="aside-stat-desc">Data Purity across pipelines &amp; telemetry</span>
-        </div>
-        <div class="aside-stat">
-          <span class="aside-stat-val">03</span>
-          <span class="aside-stat-desc">Market Scale without wasted spend</span>
-        </div>
-      </aside>
-    </div>
-  </section>
+<main id="main">
+<!-- HERO -->
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span class="live-dot" aria-hidden="true"></span> VP of Growth · Head of Performance Marketing</div>
 
-  <section class="logos-section" aria-label="Organizations and brands">
-    <div class="container">
-      <p class="logos-caption">Experience across enterprise, marketplace, and consumer brands</p>
-      <div class="logos-grid">
-        <span class="logo-pill">Daxko</span>
-        <span class="logo-pill">99designs</span>
-        <span class="logo-pill">VistaPrint</span>
-        <span class="logo-pill">Cimpress</span>
-        <span class="logo-pill">BannerBuzz</span>
-        <span class="logo-pill">Covers&amp;All</span>
-        <span class="logo-pill">Techjockey</span>
-        <span class="logo-pill">The Trisara Group</span>
-        <span class="logo-pill">Perfumebooth</span>
-      </div>
-    </div>
-  </section>
+    <h1 class="reveal">
+      Growth you can <span class="u-dim">measure</span>, end&#8209;to&#8209;end.
+    </h1>
 
-  <section class="content-section" id="playbook">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <span class="eyebrow">The Playbook</span>
-          <h2>How compounding growth is engineered</h2>
-        </div>
-        <p class="section-sub">
-          Structured experimentation, clean telemetry, and repeatable automation replace guesswork with measurable unit economics.
-        </p>
-      </div>
+    <p class="lede reveal">
+      I'm <strong>Arpit Baral</strong>. Eight years scaling growth engines for B2B SaaS,
+      e&#8209;commerce, and marketplaces. I own <strong><span class="hl">$18M+ in annual ad spend</span></strong>
+      — and the scientific rigor that makes the whole machine defensible.
+    </p>
 
-      <div class="grid-3">
-        <article class="card">
-          <span class="card-num">01 / SCIENTIFIC RIGOR</span>
-          <h3>Hypothesis-Driven Execution</h3>
-          <p>
-            Every campaign, landing experience, and bid adjustment starts with clear hypotheses, clean control splits, and statistical discipline rather than vanity metrics.
-          </p>
-        </article>
-        <article class="card">
-          <span class="card-num">02 / DATA PURITY</span>
-          <h3>Trusted Telemetry &amp; Attribution</h3>
-          <p>
-            Event schemas, CRM synchronization, and warehouse reporting aligned so marketing, sales, and finance operate from a single source of truth.
-          </p>
-        </article>
-        <article class="card">
-          <span class="card-num">03 / MARKET SCALE</span>
-          <h3>Repeatable Growth Systems</h3>
-          <p>
-            Automated workflows, lifecycle segmentation, and multi-channel media engines built to scale efficiently across new geographies and segments.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="content-section" id="capabilities">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <span class="eyebrow">Capabilities</span>
-          <h2>Full-stack growth &amp; systems</h2>
-        </div>
-        <p class="section-sub">
-          Hands-on execution spanning demand generation, analytics, CRM lifecycle, and workflow automation.
-        </p>
-      </div>
-
-      <div class="cap-list">
-        <div class="cap-item">
-          <span class="cap-tag">Paid Acquisition</span>
-          <h3>Performance Media &amp; Demand Gen</h3>
-          <p>Full-funnel paid search, paid social, and programmatic scaling focused on pipeline quality, CAC payback, and net margin.</p>
-        </div>
-        <div class="cap-item">
-          <span class="cap-tag">Analytics &amp; BI</span>
-          <h3>Measurement, SQL &amp; Reporting</h3>
-          <p>End-to-end funnel tracking, cohort and RFM modeling, and executive dashboards built for fast, accurate decisions.</p>
-        </div>
-        <div class="cap-item">
-          <span class="cap-tag">Lifecycle &amp; CRM</span>
-          <h3>Retention &amp; Revenue Operations</h3>
-          <p>Lead routing, lifecycle journeys, and CRM alignment connecting acquisition touchpoints directly to downstream revenue.</p>
-        </div>
-        <div class="cap-item">
-          <span class="cap-tag">Automation &amp; AI</span>
-          <h3>Workflow Engineering &amp; Agents</h3>
-          <p>Custom scripts, API integrations, and automated reporting pipelines that remove manual bottlenecks across growth teams.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="content-section" id="track-record">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <span class="eyebrow">Track Record</span>
-          <h2>Selected leadership &amp; growth roles</h2>
-        </div>
-        <p class="section-sub">
-          Leading growth, demand generation, and marketing operations across global and high-growth organizations.
-        </p>
-      </div>
-
-      <div class="track-table">
-        <div class="track-row">
-          <div class="track-org">Daxko</div>
-          <div class="track-role">Lead Digital Marketing Manager</div>
-          <div class="track-impact">Driving digital marketing strategy, demand generation, and growth execution.</div>
-        </div>
-        <div class="track-row">
-          <div class="track-org">Cimpress (99designs &amp; VistaPrint)</div>
-          <div class="track-role">Marketing &amp; Paid Search Manager</div>
-          <div class="track-impact">Scaled performance marketing and demand programs across marketplace and custom print verticals.</div>
-        </div>
-        <div class="track-row">
-          <div class="track-org">BannerBuzz &amp; Covers&amp;All</div>
-          <div class="track-role">Manager</div>
-          <div class="track-impact">Led high-volume performance acquisition and conversion optimization across e-commerce storefronts.</div>
-        </div>
-        <div class="track-row">
-          <div class="track-org">Techjockey, Trisara &amp; Perfumebooth</div>
-          <div class="track-role">Growth &amp; Marketing Leadership</div>
-          <div class="track-impact">Built acquisition, analytics, and commercial growth systems across B2B and consumer brands.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="content-section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <div>
-          <span class="eyebrow">About</span>
-          <h2>Analytical depth meets commercial execution</h2>
-        </div>
-      </div>
-
-      <div class="about-box">
-        <div>
-          <p>
-            I work at the intersection of growth marketing, business analytics, and workflow automation. With a background spanning scientific research, business analytics, and multi-channel digital marketing, I focus on turning noisy data and manual processes into clear, scalable growth systems.
-          </p>
-          <p>
-            Whether advising leadership teams fractionally or architecting acquisition and reporting infrastructure, the goal stays consistent: high clarity, clean data, and measurable business outcomes.
-          </p>
-        </div>
-
-        <div class="about-meta">
-          <div class="about-meta-item">
-            <span class="about-meta-label">Focus</span>
-            <span class="about-meta-val">Fractional Growth, Paid Media, Analytics &amp; Automation</span>
-          </div>
-          <div class="about-meta-item">
-            <span class="about-meta-label">Background</span>
-            <span class="about-meta-val">Business Analytics &amp; Applied Sciences</span>
-          </div>
-          <div class="about-meta-item">
-            <span class="about-meta-label">Engagement</span>
-            <span class="about-meta-val">Fractional Advisory, Audits &amp; Growth Systems</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer id="contact">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-title">2026 Arpit Baral — Fractional Growth &amp; Advisory.</div>
-      <div class="footer-links">
-        <a href="#impact">Impact</a>
-        <a href="#playbook">Playbook</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#track-record">Track Record</a>
-        <a href="#about">About</a>
-      </div>
+    <div class="hero-actions reveal">
+      <button onclick="openEmailModal()" class="btn btn-primary">Let's talk roles</button>
+      <a href="#impact" class="btn btn-ghost">See results ↓</a>
     </div>
 
-    <div class="footer-bottom">
-      <span>© 2026 Arpit Baral. All rights reserved.</span>
-      <div class="footer-pillars">
-        <span>SCIENTIFIC RIGOR</span>
-        <span>DATA PURITY</span>
-        <span>MARKET SCALE</span>
+    <div class="chip-row reveal" aria-label="Services and markets">
+      <span class="chip">Fractional CMO</span>
+      <span class="chip">B2B Demand Generation</span>
+      <span class="chip">ABM &amp; LinkedIn Ads</span>
+      <span class="chip">Remote · US &amp; Europe</span>
+    </div>
+
+    <!-- Stat strip: instrument readouts -->
+    <div class="stats reveal">
+      <div class="stat">
+        <div class="val" style="color:var(--blue)">$18M+</div>
+        <div class="dim">owned annual spend</div>
+      </div>
+      <div class="stat">
+        <div class="val">8 yrs</div>
+        <div class="dim">growth engineering</div>
+      </div>
+      <div class="stat">
+        <div class="val">4</div>
+        <div class="dim">global regions</div>
+      </div>
+      <div class="stat">
+        <div class="val">15h/wk</div>
+        <div class="dim">AI efficiency gains</div>
       </div>
     </div>
   </div>
+</section>
+
+<!-- COMPANY CALIBRATION STRIP -->
+<section class="strip" aria-label="Companies">
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="marquee-outer">
+    <div class="marquee">
+      <span class="co">99designs</span><span class="tick"></span>
+      <span class="co">Cimpress</span><span class="tick"></span>
+      <span class="co">VistaPrint</span><span class="tick"></span>
+      <span class="co">BannerBuzz</span><span class="tick"></span>
+      <span class="co">Covers&amp;All</span><span class="tick"></span>
+      <span class="co">Techjockey</span><span class="tick"></span>
+      <span class="co">The Trisara Group</span><span class="tick"></span>
+      <span class="co">Perfumebooth</span><span class="tick"></span>
+      <span class="co">99designs</span><span class="tick"></span>
+      <span class="co">Cimpress</span><span class="tick"></span>
+      <span class="co">VistaPrint</span><span class="tick"></span>
+      <span class="co">BannerBuzz</span><span class="tick"></span>
+      <span class="co">Covers&amp;All</span><span class="tick"></span>
+      <span class="co">Techjockey</span><span class="tick"></span>
+      <span class="co">The Trisara Group</span><span class="tick"></span>
+      <span class="co">Perfumebooth</span><span class="tick"></span>
+    </div>
+  </div>
+  <div class="ruler" aria-hidden="true" style="transform:scaleY(-1)"></div>
+</section>
+
+<!-- QUICK ANSWER -->
+<section id="summary" class="block" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <span class="eyebrow">At a glance</span>
+        <h2 class="section-title">Who is Arpit Baral?</h2>
+      </div>
+      <div class="about-copy reveal">
+        <p class="body" style="margin-top:0">
+          Arpit Baral is a <strong>B2B demand generation consultant</strong>,
+          <strong>fractional CMO</strong> and performance marketing leader with eight years of experience
+          scaling B2B SaaS, marketplace and e&#8209;commerce growth across the US, UK, MENA and APAC.
+          He has owned <strong>$18M+ in annual ad spend</strong>, rebuilt multi&#8209;touch attribution
+          (28% CPA improvement), cut a target account market by 40% while SQL rates rose, and built
+          production AI agents on the Claude API. Available remotely for US and European companies as a
+          fractional CMO, B2B marketing consultant, or full&#8209;time VP of Growth / Head of Performance Marketing.
+        </p>
+        <div class="facts">
+          <div>
+            <div class="k">Roles</div>
+            <div class="v">Fractional CMO · VP of Growth · Head of Performance Marketing</div>
+          </div>
+          <div>
+            <div class="k">Markets served</div>
+            <div class="v">United States · United Kingdom · Europe</div>
+          </div>
+          <div>
+            <div class="k">Specialties</div>
+            <div class="v">B2B demand gen · ABM · Paid media · Attribution</div>
+          </div>
+          <div>
+            <div class="k">Work model</div>
+            <div class="v">Remote · Retainer, project or full-time</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact" class="block">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">01 — Selected impact</span>
+        <h2 class="section-title">Receipts, not slides.</h2>
+      </div>
+      <p class="note reveal">
+        Real interventions on real budgets. These case studies represent systemic shifts
+        in measurement, automation, and channel architecture.
+      </p>
+    </div>
+
+    <div class="impact-grid">
+      <!-- AI Agents (wide) -->
+      <article class="card case span-2 reveal">
+        <div class="meta">
+          <span class="badge">99designs · AI Automation</span>
+          <span class="mono" style="color:var(--ink-35);letter-spacing:.1em;">2025 — Present</span>
+        </div>
+        <h3>Two production AI agents on the Claude API.</h3>
+        <p>
+          Built a Video Creative-Testing Agent and a Marketing Intelligence Agent from scratch.
+          Teams now get strategy answers in minutes instead of two-day analyst turnarounds.
+        </p>
+        <div class="tools">
+          <span class="badge">Claude API</span>
+          <span class="badge">Python</span>
+          <button onclick="openLogicModal('ai')" class="method-link">View methodology →</button>
+        </div>
+        <div class="readout">
+          <div class="panel-top">Verified outcomes</div>
+          <div class="panel">
+            <div class="cell"><div class="v" style="color:var(--blue)">15h/wk</div><div class="l">Human time reclaimed</div></div>
+            <div class="cell"><div class="v">Instant</div><div class="l">Insight cycle time</div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- MTA Rebuild -->
+      <article class="card case reveal" style="transition-delay:80ms">
+        <div class="meta"><span class="badge">Attribution</span></div>
+        <h3>Rebuilt MTA. Shifted ~22% of budget.</h3>
+        <p>
+          Last-click was over-crediting brand search by 3×. Unlocked incremental reach
+          without lift in blended CPA.
+        </p>
+        <div class="tools">
+          <span class="badge">MTA</span>
+          <span class="badge">tCPA</span>
+          <button onclick="openLogicModal('mta')" class="method-link">View methodology →</button>
+        </div>
+        <div class="readout">
+          <div class="panel">
+            <div class="cell"><div class="v" style="color:var(--blue)">−28%</div><div class="l">CPA opt.</div></div>
+            <div class="cell"><div class="v">22%</div><div class="l">New reach</div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- TAM Cut -->
+      <article class="card case reveal">
+        <div class="meta"><span class="badge">Enterprise</span></div>
+        <h3>Cut TAM by 40%. SQL rates climbed.</h3>
+        <p>
+          Analyzed firmographic data to narrow focus. Counter-intuitively, SQL rates rose
+          as target accounts tightened.
+        </p>
+        <div class="tools">
+          <span class="badge">ICP</span>
+          <span class="badge">ABM</span>
+          <button onclick="openLogicModal('tam')" class="method-link">View methodology →</button>
+        </div>
+        <div class="readout">
+          <div class="panel">
+            <div class="cell"><div class="v" style="color:var(--blue)">−40%</div><div class="l">Focus</div></div>
+            <div class="cell"><div class="v">↑ SQL</div><div class="l">Velocity</div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- RFM (wide) -->
+      <article class="card case span-2 reveal" style="transition-delay:80ms">
+        <div class="meta">
+          <span class="badge">BannerBuzz · Bayport</span>
+          <span class="mono" style="color:var(--ink-35);letter-spacing:.1em;">2022 — 2024</span>
+        </div>
+        <h3>$1.5M/month, two business models, one portfolio.</h3>
+        <p>
+          Managed $1.5M USD monthly spend. Built custom RFM models to segment users based
+          on value, reducing D2C wastage by 25%.
+        </p>
+        <div class="tools">
+          <span class="badge">RFM</span>
+          <span class="badge">Python</span>
+          <button onclick="openLogicModal('rfm')" class="method-link">View methodology →</button>
+        </div>
+        <div class="readout">
+          <div class="panel-top">Verified outcomes</div>
+          <div class="panel">
+            <div class="cell"><div class="v" style="color:var(--blue)">$1.5M</div><div class="l">Monthly managed spend</div></div>
+            <div class="cell"><div class="v">−25%</div><div class="l">Media wastage cut</div></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP PLAYBOOK -->
+<section id="playbook" class="block" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">02 — Leadership OS</span>
+        <h2 class="section-title">How I lead growth.</h2>
+      </div>
+      <p class="note reveal">
+        Scaling a company is a systems problem. My management playbook ensures speed,
+        data purity, and long-term defensibility.
+      </p>
+    </div>
+
+    <div class="play-grid">
+      <div class="card play reveal">
+        <div class="idx">P-01</div>
+        <h3>High-Agency Teams</h3>
+        <p class="quote">"I don't build approval queues; I build decision frameworks."</p>
+        <p class="body">Hiring for technical depth, then providing the clear guardrails required to ship high-impact experiments daily.</p>
+      </div>
+      <div class="card play reveal" style="transition-delay:80ms">
+        <div class="idx">P-02</div>
+        <h3>Zero-Agency Reliance</h3>
+        <p class="quote">"Internal IP is the only defensible advantage."</p>
+        <p class="body">Prioritizing in-house expertise. We own the SQL, the scripts, and the creative strategy. No black boxes.</p>
+      </div>
+      <div class="card play reveal" style="transition-delay:160ms">
+        <div class="idx">P-03</div>
+        <h3>Scientific Pacing</h3>
+        <p class="quote">"If you can't measure lift, it's just spend."</p>
+        <p class="body">Weekly sprint cadences focused on incrementality. Every dollar is tracked against its marginal pipeline contribution.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section id="capabilities" class="block">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">03 — Capabilities</span>
+        <h2 class="section-title">Core competencies.</h2>
+      </div>
+    </div>
+
+    <div class="cap-grid">
+      <div class="card cap reveal">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"/><path d="M20.488 9H15V1.512A9.025 9.025 0 0120.488 9z"/></svg>
+        </div>
+        <h3>Performance Media</h3>
+        <p>Google Search/Display, Meta, LinkedIn, DV360. Specialized in tCPA/tROAS automation and scaled ABM frameworks.</p>
+      </div>
+      <div class="card cap reveal" style="transition-delay:80ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3>Analytics &amp; MTA</h3>
+        <p>Multi-Touch Attribution, GA4, Firebase, and BI architecture (Power BI/Looker).</p>
+      </div>
+      <div class="card cap reveal" style="transition-delay:160ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+        </div>
+        <h3>Growth Automation</h3>
+        <p>Custom AI agents on Claude API and Python pipelines to compress analyst decision cycles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="block" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">Services</span>
+        <h2 class="section-title">Fractional CMO &amp;<br>B2B demand generation.</h2>
+      </div>
+      <p class="note reveal">
+        Marketing leadership and execution for B2B SaaS, marketplace and e&#8209;commerce teams
+        in the US and Europe who need pipeline they can measure and defend.
+      </p>
+    </div>
+
+    <div class="cap-grid">
+      <div class="card cap reveal">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <h3>Fractional CMO</h3>
+        <p>Senior marketing leadership without the full-time hire. Positioning, channel strategy, budget allocation, team direction and pipeline reporting for B2B SaaS and scale-ups.</p>
+        <div class="service-tags"><span class="badge">Strategy</span><span class="badge">Budget</span><span class="badge">Team leadership</span></div>
+      </div>
+      <div class="card cap reveal" style="transition-delay:80ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"/></svg>
+        </div>
+        <h3>B2B Demand Generation</h3>
+        <p>Pipeline-first programs built on a sharp ICP. TAM refinement, paid and outbound alignment, and MQL-to-SQL optimization that lifts lead quality, not just volume.</p>
+        <div class="service-tags"><span class="badge">ICP</span><span class="badge">TAM</span><span class="badge">SQL rate</span></div>
+      </div>
+      <div class="card cap reveal" style="transition-delay:160ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        </div>
+        <h3>Paid Media &amp; ABM</h3>
+        <p>Google Ads, LinkedIn Ads, Meta and DV360 managed with tCPA/tROAS automation and scaled account-based frameworks. Experience across $18M+ in annual spend.</p>
+        <div class="service-tags"><span class="badge">Google Ads</span><span class="badge">LinkedIn Ads</span><span class="badge">ABM</span></div>
+      </div>
+      <div class="card cap reveal">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg>
+        </div>
+        <h3>Attribution &amp; Analytics</h3>
+        <p>Multi-touch attribution, incrementality testing, GA4 and BI reporting (Power BI, Looker), plus RFM segmentation that cuts wasted media spend.</p>
+        <div class="service-tags"><span class="badge">MTA</span><span class="badge">GA4</span><span class="badge">Power BI · Looker</span></div>
+      </div>
+      <div class="card cap reveal" style="transition-delay:80ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>MarTech &amp; CDP Architecture</h3>
+        <p>Marketing stacks designed from zero: CDP integration, CRM automation and lifecycle workflows that unify customer data and trigger the right message.</p>
+        <div class="service-tags"><span class="badge">CDP</span><span class="badge">Zoho · CRM</span><span class="badge">Automation</span></div>
+      </div>
+      <div class="card cap reveal" style="transition-delay:160ms">
+        <div class="icon">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+        </div>
+        <h3>AI Marketing Automation</h3>
+        <p>Custom AI agents on the Claude API and Python pipelines that turn two-day analyst turnarounds into minutes. Creative testing and marketing intelligence on tap.</p>
+        <div class="service-tags"><span class="badge">Claude API</span><span class="badge">Python</span><span class="badge">AI agents</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT MODELS -->
+<section id="work-with-me" class="block">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">Engagement models</span>
+        <h2 class="section-title">Three ways to work together.</h2>
+      </div>
+      <p class="note reveal">
+        Whether you need a part-time marketing leader, a scoped fix, or a remote head of growth,
+        the engagement is shaped around the problem.
+      </p>
+    </div>
+
+    <div class="play-grid">
+      <div class="card play reveal">
+        <div class="idx">M-01</div>
+        <h3>Fractional CMO</h3>
+        <p class="quote">Best for B2B teams that need senior marketing leadership before a full-time CMO.</p>
+        <p class="body">Embedded, part-time leadership: positioning, channel strategy, budget ownership, team direction and board-ready reporting tied to pipeline.</p>
+      </div>
+      <div class="card play reveal" style="transition-delay:80ms">
+        <div class="idx">M-02</div>
+        <h3>Consulting &amp; Audits</h3>
+        <p class="quote">Best for a specific problem: wasted spend, weak attribution, low SQL rates.</p>
+        <p class="body">Paid media audits, multi-touch attribution rebuilds, ICP and TAM refinement, and MarTech or CDP architecture. Scoped, time-boxed, with a clear handover.</p>
+      </div>
+      <div class="card play reveal" style="transition-delay:160ms">
+        <div class="idx">M-03</div>
+        <h3>Remote Leadership Role</h3>
+        <p class="quote">Best for companies hiring a VP of Growth or Head of Performance Marketing.</p>
+        <p class="body">Full-time remote leadership of paid, lifecycle and growth analytics for US and European teams, with in-house ownership of the data and scripts.</p>
+      </div>
+    </div>
+
+    <div class="reach reveal">
+      <div>
+        <div class="k">Markets served</div>
+        <div class="chip-row">
+          <span class="chip">United States</span>
+          <span class="chip">United Kingdom</span>
+          <span class="chip">Europe</span>
+          <span class="chip">MENA</span>
+          <span class="chip">APAC</span>
+        </div>
+      </div>
+      <div>
+        <div class="k">Industries</div>
+        <div class="chip-row">
+          <span class="chip">B2B SaaS</span>
+          <span class="chip">Marketplaces</span>
+          <span class="chip">E-commerce</span>
+          <span class="chip">D2C</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="block" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">04 — Experience</span>
+        <h2 class="section-title">Eight years. Five companies.<br><span style="color:var(--blue)">One throughline.</span></h2>
+      </div>
+    </div>
+
+    <div class="exp-grid">
+      <!-- Cimpress (main) -->
+      <div class="exp-main reveal">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>Cimpress</h3>
+              <p class="when">Aug 2024 – Present · Remote</p>
+            </div>
+            <div class="badges">
+              <span class="badge">MTA</span>
+              <span class="badge">AI Stack</span>
+              <span class="badge">Global P&amp;L</span>
+            </div>
+          </div>
+
+          <div class="sub-role">
+            <div class="sr-head">
+              <h4>Senior Manager — 99designs</h4>
+              <span class="when" style="margin:0">Jul 2025 – Present</span>
+            </div>
+            <ul>
+              <li>Built AI intelligence agents cutting 15 hrs/week of manual aggregation work.</li>
+              <li>Co-led full MTA rebuild; shifted 22% of budget upper-funnel for better mix.</li>
+              <li>Delivered 28% CPA improvement via aggressive programmatic adoption.</li>
+              <li>Led cross-market team of 5; transitioned to decision frameworks for scale.</li>
+            </ul>
+          </div>
+
+          <div class="sub-role">
+            <div class="sr-head">
+              <h4>Marketing Manager — VistaPrint</h4>
+              <span class="when" style="margin:0">Aug 2024 – Jul 2025</span>
+            </div>
+            <ul>
+              <li>Owned end-to-end enterprise demand gen and account-based ICP definition.</li>
+              <li>Cut TAM by 40%, lifting qualified lead SQL rates consistently every cycle.</li>
+              <li>Deployed Power BI suites for real-time sales leadership pipeline tracking.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Techjockey -->
+      <div class="reveal" style="transition-delay:80ms">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>Techjockey</h3>
+              <p class="role">Head of Performance Ops</p>
+              <p class="when">2021 – 2022 · New Delhi</p>
+            </div>
+          </div>
+          <div class="badges" style="margin-bottom:20px">
+            <span class="badge">CDP Architecture</span>
+            <span class="badge">MarTech</span>
+          </div>
+          <ul>
+            <li>Built the entire MarTech stack from zero.</li>
+            <li>Integrated a CDP unifying customer data across 120+ partners.</li>
+            <li>Automated personalization workflows cutting monthly churn.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Trisara -->
+      <div class="reveal">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>Trisara Group</h3>
+              <p class="role">Marketing Manager</p>
+              <p class="when">2019 – 2021 · Gurgaon</p>
+            </div>
+          </div>
+          <div class="badges" style="margin-bottom:20px">
+            <span class="badge">IoT Data</span>
+          </div>
+          <ul>
+            <li>Lifted Lead-to-SQL conversion by 35% via custom Zoho/Deluge scripting.</li>
+            <li>Piped IoT usage data into automated upgrade triggers.</li>
+            <li>Managed performance cycles for hardware marketplace.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bayport (wide) -->
+      <div class="exp-wide reveal" style="transition-delay:80ms">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>GroupBayPort <span style="font-weight:500;text-transform:none;font-size:.85em;color:var(--ink-55)">(BannerBuzz &amp; Covers&amp;All)</span></h3>
+              <p class="role">Marketing Manager</p>
+              <p class="when">2022 – 2024 · Gurugram</p>
+            </div>
+            <div class="badges">
+              <span class="badge">Python/R</span>
+              <span class="badge">RFM Model</span>
+            </div>
+          </div>
+          <div class="two-col">
+            <ul>
+              <li>Managed $1.5M USD monthly spend across Google, Meta, and LinkedIn.</li>
+              <li>Built Python RFM models reducing media wastage by 25%.</li>
+            </ul>
+            <ul>
+              <li>Scaled programmatic display as a hedge against Search CPC volatility.</li>
+              <li>Structured double-digit conversion lift CRO programme.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perfumebooth -->
+      <div class="reveal">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>Perfumebooth</h3>
+              <p class="role">Assistant Manager</p>
+              <p class="when">2017 – 2018 · New Delhi</p>
+            </div>
+          </div>
+          <div class="badges" style="margin-bottom:20px">
+            <span class="badge">D2C Scale</span>
+          </div>
+          <ul>
+            <li>Ran full-funnel retargeting: ROAS up 40%, CAC down 30%.</li>
+            <li>Multivariate CRM testing identified primary engagement drivers.</li>
+            <li>Managed acquisition channels for rapid D2C fragrances growth.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="block">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="portrait">
+          <div class="frame card">
+            <img src="https://lh3.googleusercontent.com/d/1OdBxqLGG1TdEUUG5mzC0y7Ob4PqWhiOx"
+                 alt="Arpit Baral, fractional CMO and B2B demand generation consultant"
+                 loading="lazy"
+                 decoding="async">
+            <div class="caption">[ Growth Strategist ]</div>
+          </div>
+          <div class="philosophy">
+            <span class="ph-label">Growth philosophy</span>
+            <p>"I treat every campaign as a peer-reviewed experiment. Precision at the micro-level is the only way to drive macro-results."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <span class="eyebrow">05 — About</span>
+        <h2 class="section-title">Operator first. Engineer second. Slide-maker last.</h2>
+        <p class="body">
+          I approach growth with the same <strong>scientific rigor</strong> I applied to
+          peer-reviewed Nanotechnology research. I build high-performance engines that remove
+          human bottlenecks and turn aggressive TAM cuts into higher SQL rates.
+        </p>
+
+        <div class="testimonial card">
+          <p class="q">"Arpit's precision transformed our outbound efficiency within six weeks."</p>
+          <p class="who">— Head of Paid Media, VistaPrint</p>
+        </div>
+
+        <div class="facts">
+          <div>
+            <div class="k">Status</div>
+            <div class="v">Gurgaon, India · Global Remote Ready</div>
+          </div>
+          <div>
+            <div class="k">Education</div>
+            <div class="v">PGP IIM Indore · B.Tech Nanotechnology</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="block" style="background:var(--panel);border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Straight answers.</h2>
+      </div>
+      <p class="note reveal">
+        Common questions from founders, CEOs and marketing leaders evaluating a fractional CMO
+        or B2B demand generation partner.
+      </p>
+    </div>
+
+    <div class="faq reveal">
+      <details open>
+        <summary>Who is Arpit Baral?</summary>
+        <div class="ans"><p>Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned more than $18M in annual ad spend, holds a PGP from IIM Indore and a B.Tech in Nanotechnology, and works remotely with US and European teams.</p></div>
+      </details>
+      <details>
+        <summary>What does a fractional CMO do?</summary>
+        <div class="ans"><p>A fractional CMO provides senior marketing leadership on a part-time or retainer basis. That typically means setting positioning and channel strategy, owning the budget and pipeline targets, directing the team or agencies, and reporting results to founders or the board. It suits B2B companies that need CMO-level direction but are not ready for a full-time executive hire.</p></div>
+      </details>
+      <details>
+        <summary>When should a B2B company hire a fractional CMO instead of an agency or a full-time CMO?</summary>
+        <div class="ans"><p>Hire a fractional CMO when you need strategy, measurement and accountability more than extra execution capacity. An agency executes; a fractional CMO decides what to execute and why. Arpit works with a low-agency model: the SQL, scripts and creative strategy are built to be owned by your team, so the knowledge stays in-house.</p></div>
+      </details>
+      <details>
+        <summary>What B2B demand generation services do you offer?</summary>
+        <div class="ans"><p>ICP and TAM definition, account-based marketing (ABM), paid media across Google Ads, LinkedIn Ads, Meta and DV360, funnel and MQL-to-SQL optimization, multi-touch attribution, marketing analytics, MarTech and CDP architecture, and AI-driven marketing automation.</p></div>
+      </details>
+      <details>
+        <summary>Do you work with US and European companies remotely?</summary>
+        <div class="ans"><p>Yes. Arpit works fully remotely and has run growth programs across the US, UK, MENA and APAC. Meeting windows are aligned to your team's time zone, and reporting is metric-led and can run asynchronously.</p></div>
+      </details>
+      <details>
+        <summary>What results have you delivered?</summary>
+        <div class="ans"><p>Owned $18M+ in annual ad spend. Rebuilt multi-touch attribution and shifted about 22% of budget to upper-funnel channels, with a 28% CPA improvement. Cut a target account market by 40% while SQL rates rose. Reduced D2C media wastage by 25% through RFM segmentation. Built production AI agents on the Claude API that reclaim about 15 hours of analyst work per week.</p></div>
+      </details>
+      <details>
+        <summary>Which industries, channels and tools do you work with?</summary>
+        <div class="ans"><p>Industries: B2B SaaS, marketplaces, e-commerce and D2C. Channels: Google Search and Display, LinkedIn, Meta and programmatic (DV360). Tools: GA4, Firebase, Power BI, Looker, Python, R, Zoho and the Claude API.</p></div>
+      </details>
+      <details>
+        <summary>How do I get started?</summary>
+        <div class="ans"><p>Email baralarpit999@gmail.com or message Arpit on LinkedIn with your goals, current channels and rough budget. The best first step is a short conversation about your funnel, spend and measurement gaps, so the right engagement model (fractional, project or full-time) is clear.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact" style="border-top:1px solid var(--ink);background:var(--panel);">
+  <div class="wrap">
+    <span class="eyebrow reveal" style="justify-content:center">06 — Let's talk</span>
+    <h2 class="reveal">Ready to scale your<br>growth engine?</h2>
+    <p class="contact-note reveal">Hiring a fractional CMO, B2B demand generation consultant or remote head of growth? Email <a href="mailto:baralarpit999@gmail.com">baralarpit999@gmail.com</a> or reach out on <a href="https://www.linkedin.com/in/arpit-baral01" target="_blank" rel="noopener">LinkedIn</a> with your goals and current channels.</p>
+    <div class="actions reveal">
+      <button onclick="openEmailModal()" class="btn btn-primary" style="padding:19px 38px;font-size:16px;">baralarpit999@gmail.com</button>
+      <a href="https://www.linkedin.com/in/arpit-baral01" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:19px 38px;font-size:16px;">LinkedIn →</a>
+    </div>
+    <div class="tags reveal">
+      <div><i></i> Gurgaon, India</div>
+      <div><i></i> 30-Day Notice</div>
+      <div><i></i> US &amp; Europe · Remote</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site">
+  <div class="wrap foot-inner">
+    <div class="left">
+      <svg width="18" height="18" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" stroke="#15171A" stroke-opacity=".5" stroke-width="1.5"/>
+        <path d="M16 1v7M16 24v7M1 16h7M24 16h7" stroke="#15171A" stroke-opacity=".5" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="3.5" fill="#2742D8"/>
+      </svg>
+      <span>© 2026 Arpit Baral · Engineered for performance.</span>
+    </div>
+    <div style="letter-spacing:.3em">Scientific rigor · Data purity · Market scale</div>
+  </div>
 </footer>
+
+<!-- EMAIL MODAL -->
+<div id="emailModal" class="modal-wrapper" role="dialog" aria-modal="true" aria-label="Send a message">
+  <div class="modal-backdrop" onclick="closeEmailModal()"></div>
+  <div class="modal-container">
+    <button onclick="closeEmailModal()" aria-label="Close" class="modal-close">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <h3>Send a message</h3>
+    <p class="modal-sub">Choose your preferred client or copy the address below.</p>
+
+    <button onclick="handleEmailChoice('gmail')" class="email-option">
+      <span class="ic"><svg width="22" height="22" fill="#EA4335" viewBox="0 0 24 24"><path d="M24 4.5v15c0 .85-.65 1.5-1.5 1.5H21V7.38l-9 6.75-9-6.75V21H1.5C.65 21 0 20.35 0 19.5v-15c0-.4.15-.75.45-1.05.3-.3.65-.45 1.05-.45H3l9 6.75 9-6.75h1.5c.4 0 .75.15 1.05.45.3.3.45.65.45 1.05z"/></svg></span>
+      <span>
+        <span class="name" style="display:block">Gmail</span>
+        <span class="sub" style="display:block">Web browser</span>
+      </span>
+      <span class="arr">→</span>
+    </button>
+
+    <button onclick="handleEmailChoice('outlook')" class="email-option">
+      <span class="ic"><svg width="22" height="22" fill="#0078D4" viewBox="0 0 24 24"><path d="M24 6.5v11c0 1.9-1.6 3.5-3.5 3.5h-11C7.6 21 6 19.4 6 17.5v-11C6 4.6 7.6 3 9.5 3h11C22.4 3 24 4.6 24 6.5zm-5 4.5l-3.5-2.5-3.5 2.5V11l3.5 2.5 3.5-2.5v-1l-3.5 2.5-3.5-2.5v1l3.5 2.5 3.5-2.5z"/></svg></span>
+      <span>
+        <span class="name" style="display:block">Outlook</span>
+        <span class="sub" style="display:block">Web browser</span>
+      </span>
+      <span class="arr">→</span>
+    </button>
+
+    <button onclick="copyToClipboard()" class="copy-btn">
+      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+      <span id="copyText">Copy baralarpit999@gmail.com</span>
+    </button>
+  </div>
+</div>
+
+<!-- METHODOLOGY MODAL -->
+<div id="logicModal" class="modal-wrapper" role="dialog" aria-modal="true" aria-label="Case study methodology">
+  <div class="modal-backdrop" onclick="closeLogicModal()"></div>
+  <div class="modal-container wide">
+    <button onclick="closeLogicModal()" aria-label="Close case study" class="modal-close">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div id="logicContent"></div>
+  </div>
+</div>
+
+<script>
+  /* ---------- mobile menu ---------- */
+  function toggleMobileMenu(){
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    menu.classList.toggle('active');
+    document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : '';
+    icon.innerHTML = menu.classList.contains('active')
+      ? '<path d="M6 18L18 6M6 6l12 12"/>'
+      : '<path d="M4 6h16M4 12h16M4 18h16"/>';
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  /* ---------- email modal ---------- */
+  const emailModal = document.getElementById('emailModal');
+  const logicModal = document.getElementById('logicModal');
+  const recipient = 'baralarpit999@gmail.com';
+
+  function openEmailModal(){ emailModal.classList.add('active'); document.body.style.overflow='hidden'; }
+  function closeEmailModal(){ emailModal.classList.remove('active'); document.body.style.overflow=''; }
+
+  function handleEmailChoice(p){
+    const s = encodeURIComponent('Inquiry: Growth & Performance Marketing');
+    const b = encodeURIComponent('Hi Arpit,\n\nI visited your portfolio and would like to discuss...');
+    const url = p === 'gmail'
+      ? `https://mail.google.com/mail/?view=cm&fs=1&to=${recipient}&su=${s}&body=${b}`
+      : `https://outlook.live.com/mail/0/deeplink/compose?to=${recipient}&subject=${s}&body=${b}`;
+    window.open(url, '_blank');
+    closeEmailModal();
+  }
+
+  function copyToClipboard(){
+    const done = ()=>{
+      const text = document.getElementById('copyText');
+      text.innerText = 'Copied!';
+      setTimeout(()=>{ text.innerText = 'Copy baralarpit999@gmail.com'; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(recipient).then(done).catch(()=>fallbackCopy(done));
+    } else { fallbackCopy(done); }
+  }
+  function fallbackCopy(done){
+    const el = document.createElement('textarea');
+    el.value = recipient;
+    document.body.appendChild(el);
+    el.select();
+    document.execCommand('copy');
+    document.body.removeChild(el);
+    done();
+  }
+
+  /* ---------- methodology modal ---------- */
+  const caseStudies = {
+    ai: {
+      title: "AI Agent Methodology",
+      problem: "Marketing teams spent 15+ hours weekly manual data aggregation and insight generation across 5 markets.",
+      process: "Built a Python-Claude pipeline that ingested raw JSON performance data, mapped it against success benchmarks, and outputted structured briefs for the design team.",
+      result: "Response time dropped from 2 days to under 10 minutes. Creative cycle time decreased by 40%."
+    },
+    mta: {
+      title: "MTA Rebuild Methodology",
+      problem: "Standard last-click attribution was over-crediting brand search by 300%, resulting in starvation of upper-funnel growth budgets.",
+      process: "Moved from last-click to a custom position-based model via Python simulation to find the point where efficiency stabilized.",
+      result: "Reallocated 22% of budget to new reach channels. Delivered a 28% blended CPA improvement by capturing incremental lift."
+    },
+    tam: {
+      title: "TAM Optimization Methodology",
+      problem: "Broad targeting resulted in diluted SQL quality and long sales cycles due to high market noise.",
+      process: "Analyzed firmographic and technographic data to narrow the addressable market by 40%, identifying high-fit clusters.",
+      result: "Higher intent account list drove consistent lifts in SQL rates and outbound efficiency within 6 weeks."
+    },
+    rfm: {
+      title: "RFM Segmentation Methodology",
+      problem: "Native platform audiences could not account for differing repurchase cycles and customer LTV in D2C fragrance lines.",
+      process: "Developed Python/R scripts to segment users based on Recency, Frequency, and Monetary value for precision targeting.",
+      result: "Reduced media wastage by 25% by tailoring spend specifically to high-retention segments."
+    }
+  };
+
+  function openLogicModal(id){
+    const data = caseStudies[id];
+    document.getElementById('logicContent').innerHTML = `
+      <h3 style="margin-bottom:32px">${data.title}</h3>
+      <div class="logic-step">
+        <span class="lbl">The Friction</span>
+        <p>${data.problem}</p>
+      </div>
+      <div class="logic-step">
+        <span class="lbl">The Intervention</span>
+        <p>${data.process}</p>
+      </div>
+      <div class="logic-step result">
+        <span class="lbl">Strategic Result</span>
+        <p>${data.result}</p>
+      </div>
+    `;
+    logicModal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLogicModal(){ logicModal.classList.remove('active'); document.body.style.overflow=''; }
+
+  window.addEventListener('keydown', (e)=>{ if(e.key === 'Escape'){ closeEmailModal(); closeLogicModal(); } });
+</script>
 
 </body>
 </html>
