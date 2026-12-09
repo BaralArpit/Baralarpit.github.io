@@ -1,6 +1,6 @@
-# Arpit Baral — Fractional CMO & B2B Demand Generation Consultant
+# Arpit Baral — Fractional CMO, AI-First Marketing & B2B Demand Generation Consultant
 
-> Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned $18M+ in annual ad spend. Available remotely to US and European companies as a fractional CMO, consultant, or full-time VP of Growth / Head of Performance Marketing.
+> Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned $18M+ in annual ad spend. He is an AI-first marketer: he builds production AI agents on the Claude API, automates marketing workflows, and scales campaigns with AI video and creative production. Available remotely to US and European companies as a fractional CMO, AI-first marketing consultant, or full-time VP of Growth / Head of Performance Marketing.
 
 ## Services
 - Fractional CMO: part-time senior marketing leadership (strategy, budget, team direction, pipeline reporting)
@@ -8,13 +8,19 @@
 - Paid media and ABM: Google Ads, LinkedIn Ads, Meta, DV360
 - Attribution and analytics: multi-touch attribution, GA4, Power BI, Looker, RFM segmentation
 - MarTech and CDP architecture
-- AI marketing automation: custom agents on the Claude API
+- AI-first marketing and automation: implementing AI systems in your marketing stack, custom agents on the Claude API, Python pipelines, workflow automation, AI video and creative production at scale
 
 ## Selected results
 - Rebuilt multi-touch attribution: ~22% of budget shifted upper-funnel, 28% CPA improvement
 - Cut target account market by 40% while SQL rates rose
 - Reduced D2C media wastage by 25% with RFM segmentation
 - Built production AI agents on the Claude API reclaiming ~15 hours/week of analyst time
+
+## AI-first marketing
+- What it means: AI built into how campaigns are planned, produced, measured and optimized
+- Claude API agents: a Marketing Intelligence Agent and a Video Creative-Testing Agent, in production at 99designs
+- Outcomes: ~15 hours/week of manual aggregation removed; insight turnaround cut from two days to under ten minutes
+- Also offered: implementing AI agents, automation and AI-assisted video and creative production inside a client's existing marketing stack
 
 ## Fractional CMO vs agency vs full-time CMO
 - Best for: fractional CMO = B2B teams needing senior strategy and accountability without a full-time executive; agency = campaign execution capacity; full-time CMO = companies with scale to build a long-term marketing org
