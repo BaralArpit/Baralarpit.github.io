@@ -1103,6 +1103,10 @@ footer.site{
 .contact-note a{ color: var(--blue); border-bottom: 1px solid rgba(39,66,216,.35); }
 .contact-note a:hover{ border-color: var(--blue); }
 
+@media(min-width:900px){
+  .exp-tall{ grid-row: span 2; }
+  .exp-full{ grid-column: 1 / -1; }
+}
 .compare-scroll{
   border: 1px solid var(--ink);
   background: var(--panel);
@@ -1554,6 +1558,7 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
   <div class="ruler" aria-hidden="true"></div>
   <div class="marquee-outer">
     <div class="marquee">
+      <span class="co">Daxko</span><span class="tick"></span>
       <span class="co">99designs</span><span class="tick"></span>
       <span class="co">Cimpress</span><span class="tick"></span>
       <span class="co">VistaPrint</span><span class="tick"></span>
@@ -1561,7 +1566,7 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
       <span class="co">Covers&amp;All</span><span class="tick"></span>
       <span class="co">Techjockey</span><span class="tick"></span>
       <span class="co">The Trisara Group</span><span class="tick"></span>
-      <span class="co">Perfumebooth</span><span class="tick"></span>
+      <span class="co">Daxko</span><span class="tick"></span>
       <span class="co">99designs</span><span class="tick"></span>
       <span class="co">Cimpress</span><span class="tick"></span>
       <span class="co">VistaPrint</span><span class="tick"></span>
@@ -1569,7 +1574,6 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
       <span class="co">Covers&amp;All</span><span class="tick"></span>
       <span class="co">Techjockey</span><span class="tick"></span>
       <span class="co">The Trisara Group</span><span class="tick"></span>
-      <span class="co">Perfumebooth</span><span class="tick"></span>
     </div>
   </div>
   <div class="ruler" aria-hidden="true" style="transform:scaleY(-1)"></div>
@@ -1636,7 +1640,7 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
       <article class="card case span-2 reveal">
         <div class="meta">
           <span class="badge">99designs · AI Automation</span>
-          <span class="mono" style="color:var(--ink-35);letter-spacing:.1em;">2025 — Present</span>
+          <span class="mono" style="color:var(--ink-35);letter-spacing:.1em;">2025 — 2026</span>
         </div>
         <h3>Two <span class="hl">production AI agents</span> on the Claude API.</h3>
         <p>
@@ -1937,13 +1941,39 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
     </div>
 
     <div class="exp-grid">
-      <!-- Cimpress (main) -->
+      <!-- Daxko (main) -->
       <div class="exp-main reveal">
         <div class="card exp">
           <div class="head">
             <div>
+              <h3>Daxko</h3>
+              <p class="role">Senior Demand Marketing Manager</p>
+              <p class="when">Jun 2026 – Present</p>
+            </div>
+            <div class="badges">
+              <span class="badge">Paid Search</span>
+              <span class="badge">Demand Gen</span>
+              <span class="badge">LinkedIn</span>
+            </div>
+          </div>
+          <ul>
+            <li>Leading demand generation for fitness and wellness software (Club Automation, Daxko Operations), consolidating three brands into one demand engine.</li>
+            <li>Audited about $1M of paid search spend at keyword level, surfacing roughly $400K a year in recoverable efficiency across three brand accounts.</li>
+            <li>Analyzed 45K+ search terms across Search and Performance Max, producing a move/keep/cut plan for about 2,000 keywords.</li>
+            <li>Built the H2 budget allocation across 9 paid platforms from ICP-eligibility and weighted channel models.</li>
+            <li>Launched a LinkedIn thought-leadership program with four named company leaders posting under their own names.</li>
+            <li>Created reusable team systems: a social moderation SOP, a landing-page scoring framework and AI-assisted keyword and intent analysis tools.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Cimpress / Vista (tall) -->
+      <div class="exp-tall reveal" style="transition-delay:80ms">
+        <div class="card exp">
+          <div class="head">
+            <div>
               <h3>Cimpress</h3>
-              <p class="when">Aug 2024 – Present · Remote</p>
+              <p class="when">Aug 2024 – May 2026 · Remote</p>
             </div>
             <div class="badges">
               <span class="badge">MTA</span>
@@ -1955,7 +1985,7 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
           <div class="sub-role">
             <div class="sr-head">
               <h4>Senior Manager — 99designs</h4>
-              <span class="when" style="margin:0">Jul 2025 – Present</span>
+              <span class="when" style="margin:0">Jul 2025 – May 2026</span>
             </div>
             <ul>
               <li>Built AI intelligence agents cutting 15 hrs/week of manual aggregation work.</li>
@@ -1974,6 +2004,33 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
               <li>Owned end-to-end enterprise demand gen and account-based ICP definition.</li>
               <li>Cut TAM by 40%, lifting qualified lead SQL rates consistently every cycle.</li>
               <li>Deployed Power BI suites for real-time sales leadership pipeline tracking.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bayport (wide) -->
+      <div class="exp-wide reveal">
+        <div class="card exp">
+          <div class="head">
+            <div>
+              <h3>GroupBayPort <span style="font-weight:500;text-transform:none;font-size:.85em;color:var(--ink-55)">(BannerBuzz &amp; Covers&amp;All)</span></h3>
+              <p class="role">Marketing Manager</p>
+              <p class="when">2022 – 2024 · Gurugram</p>
+            </div>
+            <div class="badges">
+              <span class="badge">Python/R</span>
+              <span class="badge">RFM Model</span>
+            </div>
+          </div>
+          <div class="two-col">
+            <ul>
+              <li>Managed $1.5M USD monthly spend across Google, Meta, and LinkedIn.</li>
+              <li>Built Python RFM models reducing media wastage by 25%.</li>
+            </ul>
+            <ul>
+              <li>Scaled programmatic display as a hedge against Search CPC volatility.</li>
+              <li>Structured double-digit conversion lift CRO programme.</li>
             </ul>
           </div>
         </div>
@@ -2001,8 +2058,8 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
         </div>
       </div>
 
-      <!-- Trisara -->
-      <div class="reveal">
+      <!-- Trisara (full width) -->
+      <div class="exp-full reveal">
         <div class="card exp">
           <div class="head">
             <div>
@@ -2010,63 +2067,19 @@ table.compare tbody tr:last-child td{ border-bottom: none; }
               <p class="role">Marketing Manager</p>
               <p class="when">2019 – 2021 · Gurgaon</p>
             </div>
-          </div>
-          <div class="badges" style="margin-bottom:20px">
-            <span class="badge">IoT Data</span>
-          </div>
-          <ul>
-            <li>Lifted Lead-to-SQL conversion by 35% via custom Zoho/Deluge scripting.</li>
-            <li>Piped IoT usage data into automated upgrade triggers.</li>
-            <li>Managed performance cycles for hardware marketplace.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Bayport (wide) -->
-      <div class="exp-wide reveal" style="transition-delay:80ms">
-        <div class="card exp">
-          <div class="head">
-            <div>
-              <h3>GroupBayPort <span style="font-weight:500;text-transform:none;font-size:.85em;color:var(--ink-55)">(BannerBuzz &amp; Covers&amp;All)</span></h3>
-              <p class="role">Marketing Manager</p>
-              <p class="when">2022 – 2024 · Gurugram</p>
-            </div>
             <div class="badges">
-              <span class="badge">Python/R</span>
-              <span class="badge">RFM Model</span>
+              <span class="badge">IoT Data</span>
             </div>
           </div>
           <div class="two-col">
             <ul>
-              <li>Managed $1.5M USD monthly spend across Google, Meta, and LinkedIn.</li>
-              <li>Built Python RFM models reducing media wastage by 25%.</li>
+              <li>Lifted Lead-to-SQL conversion by 35% via custom Zoho/Deluge scripting.</li>
+              <li>Piped IoT usage data into automated upgrade triggers.</li>
             </ul>
             <ul>
-              <li>Scaled programmatic display as a hedge against Search CPC volatility.</li>
-              <li>Structured double-digit conversion lift CRO programme.</li>
+              <li>Managed performance cycles for hardware marketplace.</li>
             </ul>
           </div>
-        </div>
-      </div>
-
-      <!-- Perfumebooth -->
-      <div class="reveal">
-        <div class="card exp">
-          <div class="head">
-            <div>
-              <h3>Perfumebooth</h3>
-              <p class="role">Assistant Manager</p>
-              <p class="when">2017 – 2018 · New Delhi</p>
-            </div>
-          </div>
-          <div class="badges" style="margin-bottom:20px">
-            <span class="badge">D2C Scale</span>
-          </div>
-          <ul>
-            <li>Ran full-funnel retargeting: ROAS up 40%, CAC down 30%.</li>
-            <li>Multivariate CRM testing identified primary engagement drivers.</li>
-            <li>Managed acquisition channels for rapid D2C fragrances growth.</li>
-          </ul>
         </div>
       </div>
     </div>
