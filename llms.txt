@@ -16,6 +16,15 @@
 - Reduced D2C media wastage by 25% with RFM segmentation
 - Built production AI agents on the Claude API reclaiming ~15 hours/week of analyst time
 
+## Fractional CMO vs agency vs full-time CMO
+- Best for: fractional CMO = B2B teams needing senior strategy and accountability without a full-time executive; agency = campaign execution capacity; full-time CMO = companies with scale to build a long-term marketing org
+- Time commitment: fractional = part-time, fixed days/hours per week; agency = scope-based, shared account team; full-time = one employer
+- Cost structure: fractional = monthly retainer or project fee, no salary/benefits overhead; agency = retainer or % of spend plus production fees; full-time = salary, bonus, benefits, often equity
+- Speed to start: fractional and agency = typically a few weeks; full-time = often several months to recruit
+- Knowledge ownership: fractional = playbooks, scripts and data built for your team to own; agency = often stays with the agency; full-time = in-house
+- Accountability: fractional = pipeline and revenue metrics; agency = deliverables and channel metrics; full-time = company marketing goals
+(General comparison; actual terms vary by company.)
+
 ## Links
 - Portfolio: https://arpitbaral.com/
 - LinkedIn: https://www.linkedin.com/in/arpit-baral01

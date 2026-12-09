@@ -1102,6 +1102,74 @@ footer.site{
 }
 .contact-note a{ color: var(--blue); border-bottom: 1px solid rgba(39,66,216,.35); }
 .contact-note a:hover{ border-color: var(--blue); }
+
+.compare-scroll{
+  border: 1px solid var(--ink);
+  background: var(--panel);
+  overflow-x: auto;
+}
+table.compare{
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+table.compare thead th{
+  padding: 20px 22px;
+  font-weight: 800;
+  letter-spacing: -.02em;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--ink);
+  vertical-align: bottom;
+}
+table.compare thead th.pick{ color: var(--blue); background: var(--blue-soft); }
+table.compare thead th .tag{
+  display:block;
+  font-family: var(--font-m);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+  margin-bottom: 6px;
+}
+table.compare tbody th{
+  width: 17%;
+  padding: 20px 22px;
+  font-family: var(--font-m);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-55);
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+table.compare td{
+  padding: 20px 22px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-70);
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  border-left: 1px solid var(--line-soft);
+}
+table.compare td.pick{ background: var(--blue-soft); color: var(--ink); font-weight: 600; }
+table.compare tbody tr:last-child th,
+table.compare tbody tr:last-child td{ border-bottom: none; }
+.compare-foot{
+  margin-top: 22px;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap: 12px 28px;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-35);
+}
+@media(min-width:900px){ .compare-foot .swipe{ display:none; } }
 </style>
 <script type="application/ld+json">
 {
@@ -2032,8 +2100,93 @@ footer.site{
   </div>
 </section>
 
+<!-- COMPARISON -->
+<section id="compare" class="block" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">Compare</span>
+        <h2 class="section-title">Fractional CMO vs <span class="hl">agency</span> vs full&#8209;time.</h2>
+      </div>
+      <p class="note reveal">
+        A quick side-by-side to help you decide which model fits your stage, budget and
+        the problem you need solved.
+      </p>
+    </div>
+
+    <div class="compare-scroll reveal">
+      <table class="compare">
+        <caption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Comparison of a fractional CMO, a marketing agency and a full-time CMO</caption>
+        <thead>
+          <tr>
+            <th scope="col"><span class="tag">Model</span></th>
+            <th scope="col" class="pick"><span class="tag">Recommended for most B2B teams</span>Fractional CMO</th>
+            <th scope="col"><span class="tag">Outsourced</span>Agency</th>
+            <th scope="col"><span class="tag">Employee</span>Full-time CMO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Best for</th>
+            <td class="pick">B2B teams that need senior strategy and accountability without a full-time executive</td>
+            <td>Teams that need campaign execution capacity and specialist production</td>
+            <td>Companies with the scale and budget to build a long-term marketing org</td>
+          </tr>
+          <tr>
+            <th scope="row">Role</th>
+            <td class="pick">Sets strategy, owns budget and pipeline targets, directs the team or vendors</td>
+            <td>Executes campaigns to a brief across agreed channels</td>
+            <td>Owns the entire marketing function day to day</td>
+          </tr>
+          <tr>
+            <th scope="row">Time commitment</th>
+            <td class="pick">Part-time: a fixed number of days or hours per week</td>
+            <td>Scope-based; account team is shared across clients</td>
+            <td>Full-time, one employer</td>
+          </tr>
+          <tr>
+            <th scope="row">Cost structure</th>
+            <td class="pick">Monthly retainer or project fee; no salary, benefits or equity overhead</td>
+            <td>Retainer or percentage of spend, often plus production fees</td>
+            <td>Salary, bonus, benefits and often equity</td>
+          </tr>
+          <tr>
+            <th scope="row">Speed to start</th>
+            <td class="pick">Typically a few weeks</td>
+            <td>Typically a few weeks</td>
+            <td>Often several months to recruit and onboard</td>
+          </tr>
+          <tr>
+            <th scope="row">Knowledge ownership</th>
+            <td class="pick">Playbooks, scripts and data are built for your team to own</td>
+            <td>Often sits with the agency</td>
+            <td>Stays in-house</td>
+          </tr>
+          <tr>
+            <th scope="row">Flexibility</th>
+            <td class="pick">Scale up, scale down, or hand over to a full-time hire</td>
+            <td>Scope changes run through the contract</td>
+            <td>Hard to adjust without re-hiring or restructuring</td>
+          </tr>
+          <tr>
+            <th scope="row">Accountability</th>
+            <td class="pick">Tied to pipeline and revenue metrics</td>
+            <td>Tied to deliverables and channel metrics; varies by contract</td>
+            <td>Tied to company marketing goals</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="compare-foot reveal">
+      <span>General comparison · actual terms vary by company</span>
+      <span class="swipe">Swipe to see all columns →</span>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
-<section id="faq" class="block" style="background:var(--panel);border-top:1px solid var(--line);">
+<section id="faq" class="block">
   <div class="wrap">
     <div class="section-head">
       <div class="reveal">
