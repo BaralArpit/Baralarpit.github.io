@@ -2,6 +2,15 @@
 
 > Arpit Baral is a B2B demand generation consultant, fractional CMO and performance marketing leader with eight years of experience across B2B SaaS, marketplaces and e-commerce in the US, UK, MENA and APAC. He has owned $18M+ in annual ad spend. He is an AI-first marketer: he builds production AI agents on the Claude API, automates marketing workflows, and scales campaigns with AI video and creative production. Available remotely to US and European companies as a fractional CMO, AI-first marketing consultant, or full-time VP of Growth / Head of Performance Marketing.
 
+## Fractional CMO vs agency vs full-time CMO
+- Best for: fractional CMO = B2B teams needing senior strategy and accountability without a full-time executive; agency = campaign execution capacity; full-time CMO = companies with scale to build a long-term marketing org
+- Time commitment: fractional = part-time, fixed days/hours per week; agency = scope-based, shared account team; full-time = one employer
+- Cost structure: fractional = monthly retainer or project fee, no salary/benefits overhead; agency = retainer or % of spend plus production fees; full-time = salary, bonus, benefits, often equity
+- Speed to start: fractional and agency = typically a few weeks; full-time = often several months to recruit
+- Knowledge ownership: fractional = playbooks, scripts and data built for your team to own; agency = often stays with the agency; full-time = in-house
+- Accountability: fractional = pipeline and revenue metrics; agency = deliverables and channel metrics; full-time = company marketing goals
+(General comparison; actual terms vary by company.)
+
 ## Services
 - Fractional CMO: part-time senior marketing leadership (strategy, budget, team direction, pipeline reporting)
 - B2B demand generation: ICP and TAM definition, MQL-to-SQL optimization
@@ -9,6 +18,12 @@
 - Attribution and analytics: multi-touch attribution, GA4, Power BI, Looker, RFM segmentation
 - MarTech and CDP architecture
 - AI-first marketing and automation: implementing AI systems in your marketing stack, custom agents on the Claude API, Python pipelines, workflow automation, AI video and creative production at scale
+
+## Engagement models
+- Fractional CMO: embedded part-time leadership (positioning, channel strategy, budget ownership, team direction, pipeline reporting)
+- Consulting and audits: paid media audits, attribution rebuilds, ICP and TAM refinement, MarTech/CDP architecture, AI system implementation; scoped and time-boxed
+- Remote leadership role: full-time VP of Growth or Head of Performance Marketing for US and European teams
+- Markets: United States, United Kingdom, Europe, MENA, APAC. Industries: B2B SaaS, marketplaces, e-commerce, D2C
 
 ## Selected results
 - Rebuilt multi-touch attribution: ~22% of budget shifted upper-funnel, 28% CPA improvement
@@ -21,15 +36,6 @@
 - Claude API agents: a Marketing Intelligence Agent and a Video Creative-Testing Agent, in production at 99designs
 - Outcomes: ~15 hours/week of manual aggregation removed; insight turnaround cut from two days to under ten minutes
 - Also offered: implementing AI agents, automation and AI-assisted video and creative production inside a client's existing marketing stack
-
-## Fractional CMO vs agency vs full-time CMO
-- Best for: fractional CMO = B2B teams needing senior strategy and accountability without a full-time executive; agency = campaign execution capacity; full-time CMO = companies with scale to build a long-term marketing org
-- Time commitment: fractional = part-time, fixed days/hours per week; agency = scope-based, shared account team; full-time = one employer
-- Cost structure: fractional = monthly retainer or project fee, no salary/benefits overhead; agency = retainer or % of spend plus production fees; full-time = salary, bonus, benefits, often equity
-- Speed to start: fractional and agency = typically a few weeks; full-time = often several months to recruit
-- Knowledge ownership: fractional = playbooks, scripts and data built for your team to own; agency = often stays with the agency; full-time = in-house
-- Accountability: fractional = pipeline and revenue metrics; agency = deliverables and channel metrics; full-time = company marketing goals
-(General comparison; actual terms vary by company.)
 
 ## Experience
 - Daxko: Senior Demand Marketing Manager, Jun 2026 to present (paid search, demand generation and LinkedIn programs for fitness and wellness software brands)
